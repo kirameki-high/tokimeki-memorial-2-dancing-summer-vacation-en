@@ -1,0 +1,482 @@
+(Oh, the phone.
+ ...I wonder who it is?)
+主役: Hello, this is 主役?
+Kotoko: Oh, this is Minazuki.
+    Is now a good time?
+主役: Oh, Minazuki-san.
+    Yeah, it's fine,
+    but what's this about?
+Kotoko: It's nothing in particular,
+    but you're free tomorrow, too, aren't you?
+主役: Huh? Me?
+    I'm...
+１Yeah, I'm free
+２No, I'm not free
+２No, I'm not free
+Kotoko: I thought so.
+主役: So, why do you ask?
+Kotoko: Then come out with me for a while tomorrow.
+    There are things I want to ask you.
+主役: Huh? Where?
+Kotoko: Let me see... Central Park would do.
+    Meet me there at 10 tomorrow morning. All right?
+主役: Huh? Oh, um...
+Kotoko: Good night, then.
+主役: Oh, Minazuki-san!
+(She hung up...)
+(But I guess I've got to go...)
+(...I'm kind of tired.
+ I'll go to bed now...)
+(Oh, the phone.
+ ...I wonder who it is this time?)
+主役: Hello, this is 主役.
+Hikari: Oh,
+    you're home.
+主役: Oh, Hikari.
+    What is it?
+Hikari: Well, this is kind of sudden,
+    but practice is off tomorrow.
+    Do you want to go out somewhere?
+主役: Huh? Tomorrow?
+(What should I say?)
+１Sure, I'd love to
+２Sorry, I can't make it tomorrow
+２Sorry, I can't make it tomorrow
+Hikari: Really?
+    I'm so glad.
+主役: So, where are we going?
+Hikari: Heheheh.
+    ...There's a place I want to go.
+主役: Where?
+Hikari: Heheh, it's a secret.
+主役: Huh? Come on, tell me.
+Hikari: You'll see when we get there.
+    Okay, tomorrow at 10 in the morning,
+    let's meet at the station square.
+主役: Y-yeah, okay...
+Hikari: Well, see you tomorrow.
+    Don't be late, okay?
+主役: Yeah, got it.
+    Good night.
+Hikari: Good night.
+Hikari: Oh...
+主役: Can't we do it another day?
+Hikari: Well, I've got practice every day
+    for the rest of summer vacation...
+主役: I see...
+Hikari: But it can't be helped.
+    You've got your own plans, too.
+主役: Sorry...
+Hikari: No, don't worry about it.
+    ...Well, good night.
+主役: Good night...
+(Maybe I was a bit mean to Hikari...)
+(Well, it can't be helped.)
+(Okay, I'll go to bed now.)
+１●Continue the game
+２●Save
+２●Save
+(So, what should I do today?)
+１Go to Central Park
+２Go to the station square
+３Go somewhere else
+３Go somewhere else
+(Yeah, I should keep my promise
+ to Minazuki-san after all.)
+(But, oh, right, before that
+ I have to call Hikari and tell her I can't come...)
+(I wonder if she's home?)
+Hikari: Hello, Hinomoto speaking.
+主役: Oh, Hikari, it's me...
+Hikari: Oh,
+    what is it?
+主役: Um, it's about meeting up today...
+Hikari: Hm?
+    What about it?
+主役: Actually...
+(What should I say?)
+１I'll tell her the truth
+２I'll make up some excuse
+２I'll make up some excuse
+主役: Actually, I can't come today.
+Hikari: Huh? You mean...
+主役: I'm sorry.
+    The truth is, I'd already promised someone else.
+Hikari: ...That's mean.
+主役: I'm really sorry.
+    It was hard to say no yesterday, so I just...
+Hikari: ...That's just it.
+主役: Huh?
+Hikari: You could have just told me yesterday...
+    ...I was looking forward to it, you know.
+主役: Hikari, I...
+Hikari: Just kidding, just kidding.
+    Don't worry. I'll take it easy today.
+    I was feeling a little tired, too.
+主役: Hikari...
+Hikari: Oh, you really don't have to worry, okay?
+    Never mind that...
+主役: Huh? What?
+Hikari: Thank you for being honest with me.
+    ...Well, see you.
+主役: Y-yeah.
+    Goodbye.
+(...She was really disappointed.)
+(But it can't be helped...
+ Guess I'll head out...)
+主役: Well, I'm not feeling very well...
+Hikari: Huh? Really?
+    Are you okay?
+主役: Y-yeah, I'm fine,
+    but I don't think I can make it today...
+Hikari: Yeah, you'd better not push yourself.
+    Have a good rest, okay?
+主役: Yeah, thanks.
+Hikari: Well, take care of yourself...
+(...Forgive me, Hikari.)
+(Okay, I'll head out...)
+(I guess Minazuki-san's not here yet.)
+???: You're early.
+主役: Oh, Minazuki-san.
+Kotoko: Now, let's go.
+    We can't stand around talking here.
+主役: Y-yeah.
+    So, where are we going?
+Kotoko: Let me see... For somewhere
+    we can talk in peace...
+Kotoko: Yes, this will do.
+    Shall we sit on that settle over there?
+主役: Settle?
+    ...Oh, you mean the bench.
+Kotoko: Settle.
+主役: Oh, yeah, the settle...
+    ...Never mind that, Minazuki-san?
+Kotoko: Yes?
+主役: Well, um, what did you want to talk about?
+Kotoko: That's what I'm about to tell you.
+    Shall we sit down first?
+主役: Y-yeah.
+Kotoko: It's so lovely and cool beside the fountain.
+主役: Yeah.
+    ...So, what is it, Minazuki-san?
+Kotoko: Don't rush me.
+    You could say it's nothing important
+    to begin with.
+主役: ???
+Kotoko: Well, all right.
+    I'll come straight to the point.
+    ...What do you think of Hikari?
+主役: Huh? Of Hikari?
+Kotoko: That's right.
+    Well?
+主役: Well, wh-what do I think...?
+Kotoko: Then I'll change the question.
+    What is Hikari to you?
+主役: W-well, that's...
+Kotoko: What does she mean to you?
+    Answer just as you feel.
+(Wh-what should I say?)
+１I guess she's like a little sister
+２We're childhood friends, of course
+３I've never even thought about it
+３I've never even thought about it
+Kotoko: A little sister...
+主役: What about it?
+Kotoko: However I look at it,
+    the "little sister" is the more grown-up one...
+主役: Huh?
+Kotoko: I'm saying that if you're family,
+    Hikari seems like the older one.
+主役: ???
+Kotoko: ...*sigh* It's that sort of reaction
+    that makes me think so.
+    ...Never mind.
+主役: Huh? What do you mean, never mind?
+Kotoko: I see now that Hikari's in this all alone.
+主役: Huh? In what all alone?
+Kotoko: It's all right, it's nothing.
+    Never mind that...
+主役: ?
+Kotoko: Well, it's a fine day today,
+    so let's take a little walk.
+    We've come all this way, after all.
+主役: Oh...
+(What was Minazuki-san trying to say...?)
+Kotoko: Nobody asked you to state the facts.
+    I'm asking how you feel.
+主役: How I feel...?
+Kotoko: Then let me ask you. Childhood friends...
+    What does that mean? What kind of meaning
+    does it have for you?
+主役: What kind of meaning?
+Kotoko: Yes, whether she's precious to you, or...
+    Anything at all will do.
+    I want to hear how you feel.
+主役: ...Of course she's precious to me.
+    I mean...
+Kotoko: You mean, what?
+主役: ...All my childhood memories,
+    almost all of them, are with Hikari.
+Kotoko: ...I see.
+    You say much the same thing as Hikari...
+主役: Huh?
+Kotoko: But there's one small difference.
+主役: What's different?
+Kotoko: Hikari said all of them...
+主役: ...I see.
+Kotoko: *sigh* It looks like this will take some time,
+    but that's enough for today.
+    I'll let you off with that.
+主役: ???
+Kotoko: ...Now, we've come all this way,
+    and it's a fine day, so let's stroll in the park.
+主役: Y-yeah...
+(...I wonder what will take some time?)
+Kotoko: What?
+主役: ...I mean, Hikari and I were always together,
+    and even now, meeting after all these years,
+    we get along just like we used to...
+Kotoko: .........
+主役: Anyway, I've never even thought
+    about how I feel about Hikari...
+Kotoko: ...I see.
+主役: Yeah...
+Kotoko: ...Let me ask you one thing.
+    These past seven years,
+    did you often think of Hikari?
+主役: Huh? Of Hikari?
+Kotoko: Yes. Well?
+(How should I answer that?)
+ａI thought of her every day
+ｂI thought of her sometimes
+ｃNo, I'd forgotten all about her
+ｃNo, I'd forgotten all about her
+Kotoko: I see. So you felt the same way...
+    There's hope, at any rate.
+主役: What!?
+Kotoko: ...It's nothing.
+    At any rate, I've asked everything
+    I wanted to ask today.
+主役: Huh?
+    I haven't said anything yet...
+Kotoko: No, that's quite enough.
+    ...Never mind that.
+主役: What?
+Kotoko: It really is a lovely day.
+    Since we're here, just for today,
+    shall we spend it taking a walk together?
+主役: Y-yeah, okay...
+Kotoko: ...Now, let's go.
+Kotoko: I see, you thought of her sometimes...
+主役: Yeah, what about it?
+Kotoko: ...You pass, for now.
+主役: Huh?
+Kotoko: It's nothing.
+    Never mind that...
+主役: ?
+Kotoko: It's such a fine day.
+    Let's take a stroll in the park.
+主役: Y-yeah, okay...
+Kotoko: Now then, let's go.
+(...What did she mean, I pass?)
+Kotoko: All about her? Completely? Not even once?
+主役: Y-yeah...
+    ...Until we met at the entrance ceremony.
+Kotoko: ...Is that true?
+主役: Y-yeah, it's true, but...
+Kotoko: They're as far apart as moon and earth...
+主役: Huh?
+Kotoko: It's nothing...
+    But that's just too much...
+主役: What's too much?
+Kotoko: N-no, it's nothing...
+    ...Anyway, I feel dizzy, so I'm going home.
+主役: Huh? But we only just got here...
+Kotoko: I'm sorry.
+    But today I'm...
+    What am I going to tell Hikari...?
+主役: W-wait, Minazuki-san!
+(She's gone...)
+(What is she going to tell Hikari?
+ That I'd forgotten all about her?)
+(.........)
+(...Well, it can't be helped. What should I do now?)
+ａGo home
+ｂGo somewhere
+ｂGo somewhere
+(Yeah, I'll go home for now...)
+(Where should I go?)
+(After that, we spent the day in Central Park,
+ in what had to be
+ the worst heat of the summer...)
+(Until the whole sky was glowing with the sunset...)
+(And then...)
+Kotoko: ...Ahh, that cluelessness of yours
+    really did make me laugh.
+主役: Th-that's...
+Kotoko: Well, I think I see how Hikari feels...
+主役: Huh?
+Kotoko: Oh, it's nothing, nothing. Never you mind.
+主役: ???
+Kotoko: At any rate, I had fun today.
+    But this should be the last time
+    you go out with me. From now on...
+主役: From now on, what?
+Kotoko: ...No, never mind. It's nothing.
+    I'd be scolded for saying too much...
+主役: ???
+Kotoko: Well, anyway,
+    thank you for coming with me today.
+    Now, if you'll excuse me.
+主役: Okay, goodbye.
+Kotoko: Goodbye.
+(Okay, I'll go home...)
+Hikari: %e!!
+Hikari: Ah...
+Kotoko: What? Hikari!?
+Hikari: Oh, Kotoko.
+    ...So you two were together.
+主役: N-no, um, this is...
+Kotoko: Th-that's right, don't get the wrong idea.
+    This is...
+Hikari: I haven't got the wrong idea.
+    It's none of my business who you're with.
+    But, you know...
+Kotoko: ...What is it, Hikari?
+Hikari: I wish you wouldn't lie to me...
+Kotoko: ...Lie?
+主役: Ugh...
+Hikari: I was worried about you...
+    ...I even went to your house.
+Kotoko: Wait, Hikari, what do you mean...?
+Hikari: No, it's nothing.
+    Sorry for getting in the way...
+    ...Bye.
+Kotoko: Hikari, wait!!
+主役: Ah, Minazuki-san!!
+(...She's gone.
+ I should have told the truth...)
+(...Guess I'll go home.)
+(Oh, there's a message on the machine...)
+Kotoko: This is Minazuki.
+    ...I've heard the whole story.
+    You're the lowest!
+(...Minazuki-san's really mad.)
+(Yeah, I should keep my promise
+ to Hikari after all.)
+(But, oh, right, before that I have to call
+ Minazuki-san and tell her I can't come...)
+(I wonder if she's home?)
+Kotoko: Hello, Minazuki speaking.
+主役: Oh, Minazuki-san, it's me...
+Kotoko: Oh, what is it?
+主役: Um, it's about meeting up today...
+Kotoko: What about it?
+主役: Actually...
+(What should I say?)
+ａI'll tell her the truth
+ｂI'll make up some excuse
+ｂI'll make up some excuse
+主役: Actually, I can't come today.
+Kotoko: Oh, why so suddenly?
+主役: Well, Hikari called after you did...
+Kotoko: Hikari?
+主役: Yeah, practice was off,
+    so she asked me to go somewhere...
+Kotoko: ...Oh, I see.
+主役: I'm sorry...
+Kotoko: There's no need to apologize.
+    I see, with Hikari...
+    That's fine, then. It's all the same...
+主役: Huh?
+Kotoko: Oh, don't mind me.
+    It's fine. There's nothing left to discuss.
+主役: ?
+Kotoko: Anyway, take your time with Hikari.
+    Well, good day to you.
+主役: Oh, Minazuki-san!
+(She hung up...)
+(But she wasn't mad.
+ That's good...)
+(Okay, I'll head out.)
+主役: Well, I'm not feeling very well...
+Kotoko: Oh, that's terrible.
+    Are you all right?
+主役: Y-yeah, I'm fine,
+    but I don't think I can make it today...
+Kotoko: I see. It can't be helped, then.
+    Please have a good rest.
+主役: Yeah, thanks.
+Kotoko: Well, take care of yourself...
+(...Sorry, Minazuki-san.)
+Hikari: %e!
+Hikari: Ah.
+主役: Oh, Hikari, did you wait long?
+Hikari: No.
+    I just got here.
+    Shall we go, then?
+主役: Go where?
+Hikari: Oh, didn't I tell you?
+主役: No, you didn't.
+Hikari: Heheheh...
+主役: ?
+(And so we got on a train...)
+(And arrived at the sea.)
+(...But the weather turned bad on the way.
+ It was just a passing shower, but...)
+主役: We came all this way, and it's like this...
+Hikari: It's fine, it's fine.
+    I mean, you can't swim at this time of year,
+    and you didn't bring your swimsuit, did you?
+主役: Huh? Then why did we come to the sea?
+Hikari: ...I wanted to see it, together with you.
+Hikari: The sea's nice, too,
+    when there's nobody around.
+主役: ...Y-yeah.
+Hikari: Hey, want to race?
+主役: Huh?
+    Race?
+Hikari: Yeah.
+    Like we used to.
+主役: Okay, but our shoes'll get wet.
+Hikari: We'll be fine if we just take them off.
+主役: Huh?
+Hikari: Come on, hurry, hurry!!
+主役: ...H-hey, Hikari!!
+Hikari: Catch me if you caaan!!
+主役: Hey, wait, Hikari!!
+Hikari: Hahaha!!
+    If you're mad, come and get meee!!
+(At some point the rain stopped,
+ but we didn't even notice...)
+(We just kept running, as carefree as children...)
+(And then...)
+Hikari: Ahh, that was fun.
+主役: Yeah.
+    But I'm a little tired...
+Hikari: That's pathetic.
+    You need more exercise.
+主役: ...Yeah, maybe so.
+Hikari: Heheh, but, you know,
+    I was wrong about what I said before.
+主役: Huh? About what?
+Hikari: That I'd be faster than you
+    if we raced now.
+主役: Huh? You think so?
+Hikari: Yeah. I guess no matter how much time goes by,
+    you're a boy, and I'm a girl...
+主役: Well, of course.
+Hikari: Heheh, yeah, of course.
+    But, you know...
+主役: Hm?
+Hikari: I wish we'd come to the sea more this summer.
+主役: Yeah, me, too.
+    But summer will come again next year.
+Hikari: Yep.
+(And so the day came to an end...)
+Conductor: Next stop, Hibikino, Hibikinooo...
+Hikari: Thank you for coming with me today.
+主役: Thank you. I had fun, too.
+Hikari: Well, want to walk partway home together?
+主役: Yeah.
+(We had fun talking for a while, then said goodbye.)

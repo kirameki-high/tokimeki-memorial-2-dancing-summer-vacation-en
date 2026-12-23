@@ -1,0 +1,485 @@
+(Maybe I'll go over to the fountain.)
+???: Hello.
+主役: Oh, Shirayuki-san!!
+Shirayuki: Are you out for a walk?
+主役: Yeah, I was bored.
+Shirayuki: I see.
+主役: Are you out for a walk, too, Shirayuki-san?
+Shirayuki: Yes.
+    I live nearby,
+    so I often come here.
+主役: I see.
+Shirayuki: Are you by yourself today?
+主役: Yeah, I am.
+    Is it strange to be by myself?
+Shirayuki: Oh, not at all.
+    I'm by myself, too.
+主役: Come to think of it, you are.
+    ...But the fountain's so nice and cool.
+Shirayuki: Yes, it feels
+    really lovely at this time of year.
+主役: Hey, shall we go and talk on that bench?
+Shirayuki: Yes, I'd love to.
+(...And so the time went by in a flash, and...)
+主役: Well, I'll say goodbye here.
+Shirayuki: Yes.
+    Um...
+主役: Hm? What?
+Shirayuki: ...Thank you very much
+    for listening to me talk.
+主役: I'm the one who should thank you.
+    It was a good way to pass the time.
+Shirayuki: Was it?
+    I'm so happy
+    to hear you say that.
+主役: Well, I'll say goodbye here.
+Shirayuki: Yes, goodbye.
+(Where should I go?)
+１The courtyard
+２The sports field
+３The roof
+４Leave school
+(There's nobody around, of course...)
+???: Yo.
+主役: Oh, Jun.
+    Practice again today?
+Junichiro: Yeah, that's right.
+    What about you?
+主役: Oh, my feet
+    just brought me here.
+Junichiro: I see.
+主役: By the way, what are you
+    doing in a place like this?
+Junichiro: Oh, just taking a breather from practice.
+    It's such nice weather today.
+主役: Yeah, it really is.
+Junichiro: It'd feel great to just
+    lie back and take a nap.
+主役: Oh, that sounds nice.
+Junichiro: Must be nice, having so much free time.
+主役: I guess.
+    But you're in the club because you like it, right?
+Junichiro: Y-yeah, that's true, but...
+主役: Then what's the problem?
+Junichiro: I guess you're right.
+    And I've been on fire lately, too.
+１Huh? On fire? For kendo?
+２Huh? On fire? For a girl?
+２Huh? On fire? For a girl?
+Junichiro: Yeah, I've really been feeling it lately.
+    How can I put it? It's like every practice
+    makes me stronger...
+主役: I see.
+    Good luck with it.
+Junichiro: Yeah, thanks.
+    ...Nwoooh, now I'm all fired up.
+Junichiro: Uoooooh!!
+(Ahh, youth...)
+Junichiro: Wh-what are you, d-don't be stupid!!
+主役: Am I wrong?
+Junichiro: K-kendo, of course!!
+主役: Hahaha, I know.
+    I'm just kidding.
+Junichiro: Y-you know, I think Takumi's
+    been too much of an influence on you.
+主役: You think so?
+Junichiro: I-I'm going back to practice.
+    ...See you.
+(He's as pure-hearted as ever...)
+(Maybe I'll go over to the sports field.
+ Let's see, the shortcut is...)
+???: Oh, hello.
+主役: Oh, Sakura-san.
+Kaedeko: Oh, did you maybe come
+    to cheer at our practice game?
+(Practice game? Oh, the baseball team...
+ What should I say?)
+１Yeah, that's right
+２No, I didn't know about it
+２No, I didn't know about it
+Kaedeko: Really? I'm happy you did,
+    but I'm sorry.
+    It's already over.
+Kaedeko: Aww.
+主役: Sorry.
+Kaedeko: No, it's okay.
+    It was over ages ago, anyway.
+主役: Oh, I see.
+    ...So, who won?
+Kaedeko: Well, listen, listen!!
+    We beat a strong school in the last inning!!
+主役: Really?
+    That's great.
+Kaedeko: Thank you.
+    I'm really happy, too.
+主役: So, what are you doing now, Sakura-san?
+Kaedeko: Huh? Now?
+    I just finished tidying, and...
+    Oh, no!!
+主役: What is it?
+Kaedeko: We're having a little victory party.
+    Everyone's gone on ahead already!!
+    Oh, nooo.
+主役: Then you'd better hurry.
+Kaedeko: Yeah.
+    Well, goodbye.
+主役: Yeah, goodbye.
+(There's nobody here.)
+(Well, there's nowhere else to go, either...)
+主役: Oh, Minazuki-san.
+Kotoko: Oh, my. Hello.
+主役: So the thing you had to do was at school.
+Kotoko: That's right.
+    And you?
+主役: Oh, I had nothing to do, so I just came by.
+Kotoko: Oh, I see.
+主役: What were you doing at school?
+Kotoko: My homework, in the club room.
+主役: Homework?
+    ...Why come all this way?
+Kotoko: Isn't it obvious?
+    It's because I feel most at ease here.
+主役: I see.
+    ...But why are you even in your uniform?
+Kotoko: No special reason.
+    To get myself in the right spirit, perhaps...
+    It is formal dress for us, after all.
+主役: O-oh, that's true.
+Kotoko: Oh, that reminds me.
+    Isn't Hikari with you?
+主役: Huh? Hikari?
+    Why?
+Kotoko: That's strange...
+    She said she had no practice today,
+    so she was going to invite you...
+主役: Huh? Really?
+Kotoko: I may be mistaken,
+    so please forget it.
+    Now, if you'll excuse me.
+主役: Want to walk partway together?
+Kotoko: No.
+    If anyone saw us,
+    I'd feel bad for Hikari.
+主役: Huh? Feel bad for Hikari?
+    What do you mean?
+Kotoko: *sigh*... If you don't know, never mind.
+    Anyway, goodbye.
+(She's gone...)
+１Go to meet Kotobuki-san
+２Get something to eat
+２Get something to eat
+ａThe diner
+ｂThe burger shop
+ｂThe burger shop
+(Yeah, I'm in the mood for a proper meal.)
+(Oh, here it is, here it is.)
+???: Welcome!
+    ...Ohh!!
+主役: Oh, Ichimonji-san!
+    ...So you were here after all.
+Akane: Huh?
+    ...After all? What do you mean?
+主役: I called you earlier and got your machine.
+Akane: Oh, you called me?
+    That makes me happy.
+    ...Oh, right, what'll it be?
+主役: Oh, Ichimonji-san.
+    You're working already, at this hour?
+Akane: Yeah. Lunchtime's busy.
+    And summer vacation's the time to make money.
+    So, you're here to eat, right?
+主役: Yeah, that's right.
+Akane: What'll you have?
+主役: Let's see...
+    The daily special, then.
+Akane: Coming up.
+    ...Mister, one daily special!!
+Akane: Heeere, sorry to keep you waiting!!
+主役: Whoa!!
+    That's a huge helping!
+Akane: It's on the house, on the house.
+    ...Come on, you can have more rice, too,
+    so eat up, eat up.
+主役: Thank you.
+    ...Let's eat!
+(...M-mmm, it's good!)
+主役: Thanks, that was great.
+Akane: Oh, are you leaving?
+    ...Wow, you ate it all up.
+主役: Yeah, it was really delicious.
+Akane: Thank you.
+    I'm happy when you enjoy it.
+主役: Heheh... Here's the money.
+Akane: Oh, thanks.
+    One, two, three... Yep, that's right.
+    Thank you very much, come again!
+主役: Well, thanks for the meal.
+    Good luck with work.
+Akane: Yeah, thank you.
+Akane: Oh, wait a minute!
+主役: What is it?
+    Did I forget something?
+Akane: No, it's not that.
+    How can I put it, um...
+主役: ??
+Akane: Well, it's nothing really,
+    ...but, um, I'm happy you came.
+    That's all.
+主役: Ichimonji-san...
+Akane: Anyway, come again if you feel like it.
+    I'll be waiting.
+主役: Yeah, I'll come again.
+    ...See you.
+Akane: Yeah, bye-bye.
+(Yeah, I'll have a light meal.)
+Maeka: Heyyy, sets are a great deal right now!
+    How about it?
+    Great-deal, great-deal sets!
+主役: M-Maeka-san!!
+Maeka: Oh, hey, kid.
+    We sure run into each other a lot today.
+主役: We do, but what about the karaoke place?
+Maeka: Ohh, I'm done there for the day.
+    I'm on a roll today.
+主役: On a roll...? Don't tell me
+    you've got another one after this?
+主役: M-Maeka-san!!
+    ...Y-you work here, too?
+Maeka: That's right.
+    I've got three more jobs after this today.
+主役: Three more!?
+Maeka: That's right.
+    ...Hey, it's normal, normal.
+    Anyway, you came here to eat, right?
+主役: Y-yes.
+Maeka: Then come in, come in!!
+    ...It's dead today, even with this nice weather.
+主役: O-okay.
+Maeka: See ya, kid.
+    ...Great-deal, great-deal sets!!
+(Sh-she's so tough...)
+(It's lonely by myself...)
+主役: Oh, Yae-san!
+Kaori: Ah...
+主役: Hello.
+Kaori: ...Hello.
+主役: Were you at the art museum?
+Kaori: ...Yeah.
+主役: Do you come here a lot?
+Kaori: Not really.
+    ...There was an exhibition I wanted to see.
+主役: I see.
+    By yourself?
+Kaori: ...Yeah.
+    I don't have anyone to go with.
+主役: If you'd asked, I'd have gone with you.
+Kaori: You don't have to be so kind.
+    I can take my time if I'm alone...
+主役: O-oh.
+Kaori: ......
+主役: U-um, are you free now?
+Kaori: Huh?
+    ...Why?
+主役: Well, if you like, we could go somewhere...
+Kaori: I'm sorry.
+    ...I have something to do at home.
+主役: Oh, okay...
+Kaori: I'm sorry if that upset you.
+主役: No, it didn't.
+Kaori: Okay.
+    ...Well, goodbye.
+主役: Oh, goodbye.
+(She's gone...)
+(...Wait, huh?
+ She's coming back...)
+主役: Huh? What is it?
+Kaori: U-um...
+    I'm just not ready when it's so sudden, but...
+主役: ??
+Kaori: If you feel like it, call and ask me...
+主役: Huh?
+    O-okay.
+Kaori: That's all...
+Takumi: Yo.
+主役: Oh, Takumi.
+    What are you doing, standing around here?
+Takumi: Can't you tell?
+    I'm meeting someone, meeting someone.
+主役: Meeting who?
+Takumi: I'm not telling.
+    I'm under no duty or obligation to.
+主役: Huh?
+    Don't be stingy. Tell me.
+Takumi: No. Way.
+    ...What about you? Are you alone?
+主役: Y-yeah, I am.
+Takumi: What, you're not putting my precious info
+    to good use? What a sad guy...
+主役: Mind your own business!
+Takumi: Either way, you're in the way of my date.
+    Come on, go home, go home!!
+主役: Th-that's a mean thing to say.
+    I can do what I like, where I like.
+Takumi: ...Then no more info for you.
+    Is that okay?
+主役: Th-that's dirty...
+Takumi: If you don't want that,
+    ...go on, shoo, shoo.
+主役: ...A-all right.
+Takumi: Well, no hard feelings.
+    It's all for the sake of my love.
+主役: ......
+Takumi: She's late... Maybe she's already inside?
+    ...Should I go look?
+主役: Haven't you just been stood up?
+Takumi: Don't be so rude.
+    And why are you still here?
+    ...See you.
+主役: Yeah, see you.
+(Yeah, I'll have a light meal.)
+Maeka: Heyyy, sets are a great deal right now!
+    How about it?
+    Great-deal, great-deal sets!
+主役: M-Maeka-san!!
+Maeka: Oh, hey, kid.
+    We sure run into each other a lot today.
+主役: We do, but what about the karaoke place?
+Maeka: Ohh, I'm done there for the day.
+    I'm on a roll today.
+主役: On a roll...? Don't tell me
+    you've got another one after this?
+主役: M-Maeka-san!!
+    ...Y-you work here, too?
+Maeka: That's right.
+    I've got three more jobs after this today.
+主役: Three more!?
+Maeka: That's right.
+    ...Hey, it's normal, normal.
+    Anyway, you came here to eat, right?
+主役: Y-yes.
+Maeka: Then come in, come in!!
+    ...It's dead today, even with this nice weather.
+主役: O-okay.
+Maeka: See ya, kid.
+    ...Great-deal, great-deal sets!!
+(Sh-she's so tough...)
+(It's lonely by myself...)
+(Now, which shop should I look in...? Hm?
+ Huh? Is that...?)
+主役: Heeey, heeey!!
+    Heeey, Homuraaa!!
+Homura: What? Oh, it's you.
+    Quit yellin' my name, it's embarrassin'.
+主役: Oh, sorry, sorry.
+    ...But you just wouldn't notice me.
+Homura: How could I not notice,
+    with you yellin' that loud?
+    I was ignorin' ya, obviously.
+主役: Ignoring me? That's mean.
+    Why?
+Homura: Well, y'know, even I've got
+    my own stuff goin' on...
+主役: What? It's not like you to be so vague.
+    Don't tell me it's something you can't talk about?
+Homura: Y-y-y-you idiot!!
+    O-o-of course it's not!!
+主役: Getting flustered is even more suspicious.
+    ...What is it? Come on, tell me.
+Homura: ...Hey, don't tell me you've got
+    way too much time on your hands?
+主役: Huh?
+Homura: I'm sayin' only a guy with nothin' to do
+    goes pokin' into people's business like that!!
+主役: Th-that's not it.
+Homura: Then don't push it, and don't ask questions.
+    Leave me alone, and don't follow me.
+    That's all. ...See ya.
+主役: H-hey, Homura!!
+(Hmmm, she's definitely hiding something...
+ I'll get to the bottom of it soon...)
+(...Huh?
+ Is that... Oh, no doubt about it.)
+主役: Heeey, Homura!
+Homura: Oh, it's you.
+    ...So we ran into each other after all.
+主役: What do you mean, after all?
+    ...Come to think of it, didn't you
+    say you had something to do?
+Homura: Yeah, that's already done.
+主役: I see.
+    So you're free now.
+Homura: Yeah, pretty much.
+    You're free, too, right?
+    Wanna go eat somethin'?
+主役: Yeah, sure.
+Homura: All right, so where should we go...?
+    Oh, I know, there's a good place near here.
+    Let's go.
+主役: Yeah.
+(.........)
+Homura: Ahh, I'm stuffed, I'm stuffed.
+    Well? Good, wasn't it?
+主役: Yeah, it really was.
+Homura: Right?
+    I'm picky when it comes to food.
+    So, what're ya doin' now?
+主役: Oh, I've got something to do.
+Homura: Yeah?
+    Okay, see ya.
+主役: Yeah, see you.
+(Okay, it's just about time.
+ I'll head for the station square.)
+(Going in by myself, huh...
+ What should I do?)
+１Go in
+２Don't go in
+２Don't go in
+(I came all this way.
+ Okay, I'll go in.)
+(I'm glad it's not crowded.
+ ...Now, what should I sing?)
+???: Heeere, sorry to keep you waiting!!
+Maeka: Here are the drinks you ordered!
+    ...Wait, it's the kid!!
+主役: M-Maeka-san!!
+    ...Y-you work here, too?
+Maeka: That's right.
+    When it comes to jobs, your big sister here
+    is second to none, in quality and quantity.
+主役: Oh, r-really...?
+Maeka: Never mind that, kid.
+    Are you by yourself today?
+主役: Y-yeah.
+Maeka: Ohhh, good grief...
+    Your big sister's in despair...
+主役: ?
+Maeka: Here it is, a bright, sunny summer vacation,
+    and a kid in the prime of his youth
+    is in a place like this, all by himself...
+主役: A place like this? Don't you work here?
+Maeka: Well, yeah, I do,
+    but putting that aside...
+    Ahh, what a shaaame!!
+主役: Wh-what's a shame?
+Maeka: Well, if it weren't for work, I'd take you
+    somewhere healthier, kid, and guide you
+    down the right path...
+主役: O-oh...
+    So, about that work...
+Maeka: Hmm, what about it?
+主役: Is it okay for you to be doing this?
+Maeka: Ah!! Oh, nooo!!
+    ...Here you go, the drink you ordered.
+    Wait, no alcohol for you!!
+主役: ...I didn't order that.
+Maeka: Huh!?
+    ...Oopsie, I must have the wrong room.
+    So sorryyy... Well, see you, kid.
+(She's in a rush wherever she goes...)
+(Now, let me pull myself together and sing...)
+(........., ........., .........)
+(Well, it's about time.
+ ...Guess I'll leave.)
+(Okay, it's just about time.
+ We're meeting at the station square, right?
+ All right, let's go.)

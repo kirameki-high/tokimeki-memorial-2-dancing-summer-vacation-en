@@ -1,0 +1,47 @@
+# Game images, extracted files and anything built from them - never commit
+*.bin
+*.BIN
+*.cue
+*.m3u
+*.iso
+*.img
+*.chd
+*.STR
+*.BMP
+*.TML
+*.TPM
+*.TPX
+*.png
+*.jpg
+Dancing Summer Vacation (Japan)*/
+English/
+Work/DSV*/
+Work/test*/
+Work/x1/
+Work/emu/progress/
+Work/menus/DSV*/
+Work/menus/emu/s/
+Work/menus/emu/sup*/
+Work/menus/out/
+Work/menus/pics/
+Work/menus/x/
+
+# The Japanese script and pages made from it. handoff/tools/dump_script.py and Work/tools/checktr.py make them again
+handoff/script_jp.tsv
+handoff/images/
+translations/script_en.tsv
+translations/review*.html
+
+# xdelta patches: attach them to a release, don't commit them
+Patches/
+*.xdelta
+
+# Compiled test emulator drivers
+Work/emu/psx
+Work/emu/psx.old
+Work/menus/emu/psx
+Work/menus/emu/psx2
+
+__pycache__/
+*.pyc
+.DS_Store

@@ -1,0 +1,116 @@
+# address	mode	English	(mode: n = narrow font, f = wide letters, one per 16 px cell; p = must stay in its own slot; m = map label, padded so its box fits)
+80010748	f	←→ Volume
+80010760	f	←→ On/Off
+80010778	m	Karaoke
+8001078c	m	Shopping District
+8001079c	m	Burger Shop
+800107b0	m	Hibikino High
+800107c0	m	Central Park
+800107cc	m	Diner
+800107d8	m	Flea Market
+800107e4	m	Station Square
+800107f4	m	Riverside Park
+80070090	m	Zoo
+80070098	m	Art Museum
+800700a0	m	Orchard
+800700a8	m	Amusement Park
+800700b0	m	Aquarium
+800700b8	m	Cinema
+800700c0	m	Botanical Garden
+80010828	np	　Please insert DISC 2.
+8001084c	np	　This is not DISC 2.
+80010870	np	　Please insert DISC 1.
+80010894	np	　This is not DISC 1.
+80010924	f	Hikari
+80010918	f	Kotoko
+800700e8	f	Miyuki
+8001090c	f	Akane
+80010900	f	Homura
+800108f4	f	Miho
+800108e8	f	Kaori
+800108dc	f	Kaedeko
+800108d0	f	Mei
+800108c4	f	Kasumi
+800700e0	f	Takumi
+800108b8	f	Junichiro
+8001093c	n	%d/%d/1999 (%s)
+80010c3c	n	Note: you are controlling Kotobuki-san.
+80010c68	n	Note: you are controlling Shirayuki-san.
+80010f0c	n	　　Effects
+80010f2c	n	　　Voice
+80010f4c	n	　　Music
+80010f6c	n	６　Vibration:  [ON]  /  OFF
+80010f90	n	６　Vibration:   ON   /  [OFF]
+80010fc8	n	４　Load Game
+80010fdc	n	５　Load EVS
+80010ff0	n	７　Exit
+80011000	n	１　"I've come this far, I'll save."
+80011024	n	２　"Nay! A real man keeps no records!"
+80011054	n	？　Cancel
+80011064	n	１　Memory card slot 1
+80011084	n	２　Memory card slot 2
+800110a4	n	３　Cancel
+800110b8	n	１　Format it
+800110d0	n	２　Cancel
+800110e4	n	１　Overwrite
+800110f8	n	１　Update the system file
+8001111c	n	２　Continue, don't update
+8001113c	n	　Save canceled.
+80011160	n	　Not keeping any records? You do like to live wild.
+80011198	n	　Please choose a memory card slot.
+800111c4	n	　No memory card found.
+800111ec	n	　This memory card is not formatted.
+80011218	n	　Format complete.
+80011234	n	　Format failed.
+80011258	n	　Load failed.
+80011274	n	　Not enough free blocks.
+80011298	n	　Save failed.
+800112b4	n	　Save complete.
+800112d0	n	　No EVS data was found.
+800112fc	n	　Load complete.
+80011318	n	　Memory card slot 1
+80011338	n	　System data autoloaded.
+80011360	n	　System file updated.
+80011388	n	　There is no data.
+800113a4	n	　There is no system file.
+800113c8	n	　Load stopped.
+800113e4	n	　This old-version data cannot be used.
+80011410	n	　This data is invalid.
+80011428	n	　A new memory card was detected.
+80011454	n	　Format stopped.
+80011474	n	　This memory card is already formatted.
+800114a8	n	　Format stopped.
+800114cc	n	　Checking the memory card...
+800114f8	n	　Saving...
+8001150c	n	　Do not remove the memory card.
+80011534	n	　Formatting...
+80011550	n	　Creating the system file...
+80011578	n	　Loading EVS data...
+800115a0	n	　Please wait.
+800115bc	n	　Loading...
+800115f0	f	Memory Card 1
+8001160c	f	Memory Card 2
+80011628	fp	ＴＭ２　ＤＳＶ　　Ｓｙｓｔｅｍ　　
+8001164c	fp	ＴＭ２　ＤＳＶ　［００］　
+80011688	f	Load EVS
+800116ac	f	Load Game
+800116c0	f	Blocks left: %d
+800116dc	n	　Load the main game's system data?
+80011708	n	１　Load the system data
+80011728	n	２　Don't load it
+8001173c	f	Main Game Data
+800654bc	np	(New)       
+800654ec	f	Left:00
+80070438	fp	Ｅｖｅ
+80070440	fp	ＰＭ
+80070448	fp	ＡＭ
+80070450	np	-kun
+8007045c	np	-san
+80070434	f	Ｌａｔｅ
+W0	w	Sun
+W1	w	Mon
+W2	w	Tue
+W3	w	Wed
+W4	w	Thu
+W5	w	Fri
+W6	w	Sat

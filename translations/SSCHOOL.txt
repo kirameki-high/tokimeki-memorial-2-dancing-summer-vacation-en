@@ -1,0 +1,314 @@
+(Somehow my feet just brought me here...)
+(There's nobody around the gate, of course...)
+(There must be people if I go inside, though...)
+(Where should I go?)
+１The courtyard
+２The sports field
+３The roof
+４Leave school
+(There's nobody around, of course...)
+???: Yo.
+主役: Oh, Jun.
+    Practice again today?
+Junichiro: Yeah, that's right.
+    What about you?
+主役: Oh, my feet
+    just brought me here.
+Junichiro: I see.
+主役: By the way, what are you
+    doing in a place like this?
+Junichiro: Oh, just taking a breather from practice.
+    It's such nice weather today.
+主役: Yeah, it really is.
+Junichiro: It'd feel great to just
+    lie back and take a nap.
+主役: Oh, that sounds nice.
+Junichiro: Must be nice, having so much free time.
+主役: I guess.
+    But you're in the club because you like it, right?
+Junichiro: Y-yeah, that's true, but...
+主役: Then what's the problem?
+Junichiro: I guess you're right.
+    And I've been on fire lately, too.
+１Huh? On fire? For kendo?
+２Huh? On fire? For a girl?
+２Huh? On fire? For a girl?
+Junichiro: Yeah, I've really been feeling it lately.
+    How can I put it? It's like every practice
+    makes me stronger...
+主役: I see.
+    Good luck with it.
+Junichiro: Yeah, thanks.
+    ...Nwoooh, now I'm all fired up.
+Junichiro: Uoooooh!!
+(Ahh, youth...)
+Junichiro: Wh-what are you, d-don't be stupid!!
+主役: Am I wrong?
+Junichiro: K-kendo, of course!!
+主役: Hahaha, I know.
+    I'm just kidding.
+Junichiro: Y-you know, I think Takumi's
+    been too much of an influence on you.
+主役: You think so?
+Junichiro: I-I'm going back to practice.
+    ...See you.
+(He's as pure-hearted as ever...)
+(Maybe I'll go over to the sports field.
+ Let's see, the shortcut is...)
+???: Oh, hello.
+主役: Oh, Sakura-san.
+Kaedeko: Oh, did you maybe come
+    to cheer at our practice game?
+(A game? Oh, the baseball team...
+ What should I say?)
+１Yeah, that's right
+２No, I didn't know about it
+２No, I didn't know about it
+Kaedeko: Really? I'm happy you did,
+    but I'm sorry.
+    It's already over.
+Kaedeko: Aww.
+主役: Sorry.
+Kaedeko: No, it's okay.
+    It was over ages ago, anyway.
+主役: Oh, I see.
+    ...So, who won?
+Kaedeko: Well, listen, listen!!
+    We beat a strong school in the last inning!!
+主役: Really?
+    That's great.
+Kaedeko: Thank you.
+    I'm really happy, too.
+主役: So, what are you doing now, Sakura-san?
+Kaedeko: Huh? Now?
+    I just finished tidying, and...
+    Oh, no!!
+主役: What is it?
+Kaedeko: We're having a little victory party.
+    Everyone's already gone!!
+    Oh, nooo.
+主役: Then you'd better hurry.
+Kaedeko: Yeah.
+    Well, goodbye.
+主役: Yeah, goodbye.
+(There's nobody here.)
+(Well, there's nowhere else to go, either...)
+主役: Oh, Minazuki-san.
+Kotoko: Oh, my. Hello.
+主役: So the thing you had to do was at school.
+Kotoko: That's right.
+    And you?
+主役: I had nothing to do, so I just came by.
+Kotoko: Oh, I see.
+主役: What were you doing at school?
+Kotoko: My homework, in the club room.
+主役: Homework?
+    ...Why come all this way?
+Kotoko: Isn't it obvious?
+    It's because I feel most at ease here.
+主役: I see.
+    ...But why are you even in your uniform?
+Kotoko: No special reason.
+    To get in the right spirit, perhaps...
+    It is formal dress for us, after all.
+主役: O-oh, that's true.
+Kotoko: Oh, that reminds me.
+    Isn't Hikari with you?
+主役: Huh? Hikari?
+    Why?
+Kotoko: That's strange...
+    She said she had no practice today,
+    so she'd invite you...
+主役: Huh? Really?
+Kotoko: I may be mistaken,
+    so please forget it.
+    Now, if you'll excuse me.
+主役: Want to walk partway together?
+Kotoko: No.
+    If anyone saw us,
+    I'd feel bad for Hikari.
+主役: Huh? Feel bad for Hikari?
+    What do you mean?
+Kotoko: *sigh*... If you don't know, never mind.
+    Anyway, goodbye.
+(She's gone...)
+(There's nobody here...)
+１I'll go over to the sports field
+２Maybe I'll go over to the courtyard
+(Maybe I'll go over to the courtyard.
+ Let's see, the shortcut is...)
+???: Oh, hello.
+主役: Oh, Sakura-san.
+Kaedeko: Oh, did you maybe come
+    to cheer at our practice game?
+(A game? Oh, the baseball team...
+ What should I say?)
+１Yeah, that's right
+２No, I didn't know about it
+２No, I didn't know about it
+Kaedeko: Really? I'm happy you did,
+    but I'm sorry.
+    It's already over.
+Kaedeko: Aww.
+主役: Sorry.
+Kaedeko: No, it's okay.
+    It was over ages ago, anyway.
+主役: Oh, I see.
+    ...So, who won?
+Kaedeko: Well, listen, listen!!
+    We beat a strong school in the last inning!!
+主役: Really?
+    That's great.
+Kaedeko: Thank you.
+    I'm really happy, too.
+主役: So, what are you doing now, Sakura-san?
+Kaedeko: Huh? Now?
+    I just finished tidying, and...
+    Oh, no!!
+主役: What is it?
+Kaedeko: We're having a little victory party.
+    Everyone's already gone!!
+    Oh, nooo.
+主役: Then you'd better hurry.
+Kaedeko: Yeah.
+    Well, goodbye.
+主役: Yeah, goodbye.
+???: %e
+???: Ah.
+主役: Oh, Hikari.
+    Practice again today?
+    So you are practicing.
+Hikari: Yeah, that's right.
+    And you just sort of wandered in again?
+主役: Y-yeah.
+    I did, but...
+Hikari: Hahaha, I knew it.
+    ...You've got nothing to do, huh?
+主役: Y-yeah.
+Hikari: Then do you want to run with me,
+    to get some exercise?
+主役: Huh? M-me?
+    You can't just spring that on me...
+Hikari: Haha, just kidding.
+    It's bad for you to start so suddenly.
+主役: Y-yeah, I guess so.
+Hikari: Yeah. You're out of shape lately, right?
+主役: Yeah, well, I don't, but...
+Hikari: Heheh.
+    ...But it's such a waste.
+主役: Huh? What's a waste?
+Hikari: I mean, you used to be
+    such a fast runner.
+主役: Huh? Was I?
+Hikari: Yeah.
+    ...Don't you remember?
+主役: Yeah...
+Hikari: You'd always shout "Let's race!"
+    and then run off
+    and leave me behind.
+主役: D-did I?
+Hikari: Yeah, you did.
+    I used to cry a lot, remember?
+    So you don't remember, huh...
+主役: ...Sorry.
+Hikari: Oh, you don't have to apologize.
+    It was a long time ago...
+主役: Hikari...
+Hikari: Oh, but if we raced now,
+    I'd win for sure.
+主役: Huh? Well, that's...
+    ...You might be right.
+Hikari: See? Heheheh.
+    I mean, I train every day.
+主役: Yeah.
+Hikari: Well, time to get back to practice.
+    See you later.
+主役: Okay.
+(She practically bounced away...
+ I don't think I could beat her now.)
+(There's no point staying at school any longer.)
+(Maybe I'll go over to the sports field.
+ Let's see, the shortcut is...)
+???: Oh, hello.
+主役: Oh, Sakura-san.
+Kaedeko: Oh, did you maybe come
+    to cheer at our practice game?
+(A game? Oh, the baseball team...
+ What should I say?)
+１Yeah, that's right
+２No, I didn't know about it
+２No, I didn't know about it
+Kaedeko: Really? I'm happy you did,
+    but I'm sorry.
+    It's already over.
+Kaedeko: Aww.
+主役: Sorry.
+Kaedeko: No, it's okay.
+    It was over ages ago, anyway.
+主役: Oh, I see.
+    ...So, who won?
+Kaedeko: Well, listen, listen!!
+    We beat a strong school in the last inning!!
+主役: Really?
+    That's great.
+Kaedeko: Thank you.
+    I'm really happy, too.
+主役: So, what are you doing now, Sakura-san?
+Kaedeko: Huh? Now?
+    I just finished tidying, and...
+    Oh, no!!
+主役: What is it?
+Kaedeko: We're having a little victory party.
+    Everyone's already gone!!
+    Oh, nooo.
+主役: Then you'd better hurry.
+Kaedeko: Yeah.
+    Well, goodbye.
+主役: Yeah, goodbye.
+主役: Oh, Minazuki-san.
+Kotoko: Oh, my. Hello.
+主役: So the thing you had to do was at school.
+Kotoko: That's right.
+    And you?
+主役: I had nothing to do, so I just came by.
+Kotoko: Oh, I see.
+主役: What were you doing at school?
+Kotoko: My homework, in the club room.
+主役: Homework?
+    ...Why come all this way?
+Kotoko: Isn't it obvious?
+    It's because I feel most at ease here.
+主役: I see.
+    ...But why are you even in your uniform?
+Kotoko: No special reason.
+    To get in the right spirit, perhaps...
+    It is formal dress for us, after all.
+主役: O-oh, that's true.
+Kotoko: Oh, that reminds me.
+    Isn't Hikari with you?
+主役: Huh? Hikari?
+    Why?
+Kotoko: That's strange...
+    She said she had no practice today,
+    so she'd invite you...
+主役: Huh? Really?
+Kotoko: I may be mistaken,
+    so please forget it.
+    Now, if you'll excuse me.
+主役: Want to walk partway together?
+Kotoko: No.
+    If anyone saw us,
+    I'd feel bad for Hikari.
+主役: Huh? Feel bad for Hikari?
+    What do you mean?
+Kotoko: *sigh*... If you don't know, never mind.
+    Anyway, goodbye.
+(She's gone...)
+(Everyone who's at school now
+ is busy with their clubs...)
+(I don't want to get in the way, so I'll leave...)
+(Hmm, maybe I'll go home for today...)
+(What should I do now...?)
+１Go somewhere else
+２Go home
+２Go home

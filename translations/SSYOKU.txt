@@ -1,0 +1,72 @@
+(There's nobody here.
+ Maybe I'll go somewhere else...)
+???: %e.
+主役: Oh, Minazuki-san.
+Kotoko: What are you doing in a place like this?
+主役: Oh, nothing much...
+Kotoko: I see... Plenty of time to kill, as always.
+主役: Yeah... What about you?
+Kotoko: Me? I thought I'd look at the plants,
+    to take my mind off things...
+主役: Off things?
+Kotoko: Yes, off things.
+    Everyone has times when they don't want
+    to be at home, don't they? That's all it is.
+主役: I see.
+Kotoko: So, what are you going to do now?
+主役: N-no, I hadn't really thought about it...
+Kotoko: I see. Then join me in admiring the plants.
+主役: Huh!?
+Kotoko: It's better than wandering about aimlessly.
+    They say it calms the mind, too.
+主役: O-oh...
+Kotoko: Come on, don't dawdle.
+    We're going.
+(And so I ended up
+ keeping Minazuki-san company.)
+Kotoko: Look at this.
+    Such splendid branches. It's quite enchanting...
+主役: O-oh...
+Kotoko: Well? Has it cleared away
+    some of your idle thoughts and refreshed you?
+１Yes, completely
+２Yes, a little
+３No, not at all
+３No, not at all
+Kotoko: I see. That's good.
+    By the way...
+Kotoko: A little?
+    That's not very reassuring...
+    Well, never mind. However...
+Kotoko: I'm appalled...
+    Do you have more worldly desires than most?
+    Well, never mind. Let me tell you one thing.
+主役: Y-yes, what is it?
+Kotoko: This was pure chance. You merely came along,
+    so don't go getting the wrong idea.
+    Well, good day to you.
+(I know, I know.
+ I just came along, right...?)
+(I'm a little tired...)
+(The botanical garden, huh...)
+(It might be a nice change of pace once in a while...)
+(There really is green everywhere...)
+(.........)
+(.........)
+(...At least it was a good way to kill time.)
+(I've come here again. What should I do?
+ Maybe I'll go in...)
+(Yeah, I've come all this way, so I'll go in.)
+(.........)
+(.........)
+(Yeah, it's not a place that changes much...)
+(I've come here again, but it's not a place
+ to look at over and over...)
+(Next time I'll come with somebody...)
+(I've come here again, but it's not a place
+ to go in over and over in one day...)
+(Hmm, maybe I'll go home for today...)
+(What should I do now...?)
+１Go somewhere else
+２Go home
+２Go home

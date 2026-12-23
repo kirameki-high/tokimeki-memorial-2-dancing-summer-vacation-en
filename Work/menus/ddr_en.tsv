@@ -1,0 +1,64 @@
+# dance game text: pointer address, English. Usable marks: ! ? . - % ' (the game's small font has no comma or colon)
+# help lines: at most 30 letters. ddrtext.py pads odd ones, because the game reveals two bytes at a time
+8009b32c	Please light the room well and
+8009b330	play as far from the TV screen
+8009b334	as you can. When using the
+8009b338	dance controller read its manual
+8009b33c	carefully first and use it
+8009b340	correctly and safely. Please
+8009b344	also take care not to disturb
+8009b348	your neighbors. Thank you.
+8009b6e8	This game uses your feet.
+8009b6ec	Listen to the song and step
+8009b6f0	right on the beat.
+8009b6f4	Aim for a Perfect and
+8009b6f8	do your best.
+8009b6fc	You use your feeeet for this!
+8009b700	Listen to the song and step
+8009b704	riiight on the beat!
+8009b708	Aim for a Perfect and
+8009b70c	let's do our best!
+8009b710	This game uses your feet.
+8009b714	Listen to the song and step
+8009b718	on the beat. That's the game.
+8009b71c	Aim for a Perfect and
+8009b720	let's do our best.
+8009b724	You play this with your feet.
+8009b728	Listen to the song and step
+8009b72c	right on the beat.
+8009b730	Aim for a Perfect and
+8009b734	let's both do our best.
+8009b738	You play this with your feet.
+8009b73c	Listen to the song and step
+8009b740	right on the beat.
+8009b744	Aim for a Perfect and
+8009b748	let's both do our best.
+800e9570	Up!
+800e9578	Down!
+800e9580	Left!
+800e9588	Right!
+800e9590	Up-down!
+800e9598	Left-right!
+800e95a0	Up-right!
+800e95a8	Down-right!
+800e95b0	Up-left!
+800e95b8	Down-left!
+800e95bc	Ah...
+800e95c0	Sorry...
+800e95c4	Oh no...
+800e95c8	Huh?
+800e95d8	Go Kotobuki-san!
+800e95f8	Go Yae-san!
+800e9618	Go Shirayuki-san!
+800ea1bc	Glad I Met You
+800ea1c8	In a Spring Breeze
+800ea1d4	Heartbeat Music Box
+800ea1e0	God of Courage
+800ea1ec	Our Time Together
+800ead28	Motto! Motto! Tokimeki
+800ead2c	Our Time Together
+800ead30	God of Courage
+800ead34	Glad I Met You
+800ead38	Heartbeat Music Box
+800ead3c	In a Spring Breeze
+800ead40	Hero

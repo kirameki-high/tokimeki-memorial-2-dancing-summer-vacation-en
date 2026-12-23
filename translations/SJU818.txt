@@ -1,0 +1,51 @@
+(I'm meeting Jun at the shrine this evening.
+ Now, what should I do until then?)
+(The weather's nice, so I'll go out somewhere.)
+１Practice for the tournament
+２Go out, since the weather's nice
+２Go out, since the weather's nice
+(Yeah, I have to practice!)
+１Keep going
+２Stop here
+２Stop here
+(...Phew, time for a little break.)
+(It's still this early...
+ What should I do now?)
+ａStop practicing and go out
+ｂNo, today I practice hard!
+ｂNo, today I practice hard!
+(Yeah, I need to take a breather, too.)
+(Where should I go?)
+(That's right. For Kotobuki-san, and for everyone
+ who's cheering me on, I have to do my best!!)
+(Huh, the phone's ringing.
+ ...I wonder who it is?)
+主役: Hello, this is 主役?
+Miyuki: Ah,
+    %e!!
+主役: Oh, Kotobuki-san!
+Miyuki: Whatcha doing right now?
+主役: Oh, I'm practicing.
+Miyuki: What, you went and bought it?
+主役: No, I didn't.
+    You see...
+(...Blah, blah, blah...)
+主役: ...And that's the story.
+Miyuki: Friends are such a blessing.
+主役: Yeah, they really are.
+Miyuki: But Miyuki's thankful, too!
+主役: To who?
+Miyuki: To you, of course!!
+    Who else!!
+主役: What, me?
+Miyuki: That's right!
+    You're working so hard for Miyuki, after all.
+    ...Okay! Miyuki will work even harder, too!!
+主役: Yeah, that's the spirit, that's the spirit!!
+Miyuki: Okay, bye-bye!!
+(All right, I'll do my best, too!!)
+１Keep going
+２Stop here
+２Stop here
+(...Oh, look at the time.
+ I have to hurry and meet Jun...)
