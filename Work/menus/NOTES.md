@@ -24,14 +24,14 @@ Everything here is separate from the scene script and `DSV test4`, which is only
 
 ## Left
 1. (done in menus5) Ending credits.
-2. Not seen in the emulator: dance game cheer lines, records with scores, a filled Album, formatting a card, card errors other than "not formatted".
+2. Seen in the emulator since (23 Dec 2026, afternoon), all fine: dance cheer lines, records and rankings with scores, a filled Album, formatting a card, a full card. Still not seen: the "load/save/format failed" messages, which need a card failure.
 
 ## menus3 (23 Dec 2026)
 - Name entry: `tools/nameentry.py`, run after textpatch and exetext. New code at 80024ff4-800255ec (3 bytes left), prompt buffer 80010ed8. One ASCII byte per letter, 6 letters per name; surname 80070678, given name 80070670. The limit comes from the 8-byte save fields.
 - Message boxes are sized by byte length (length/2 x 16 px) and the button icon covers the last 16 px, so `exetext.py` pads messages with spaces. Titles and save-list cells are one letter per 16 px cell: period of day has 4 cells ("Late", not "Night"), empty slots show "(New)".
 - Dance game song list hints (only on Disc 2, CDROM2/YAM_D/SELECT_M.TPM): `tools/ddrselect.py` -> `out/SELECT_M.TPM`. Disc 2 files are in `x/cd2`.
 - Seen working: title menu, options, system data question, name entry, first scene, story dance, save, overwrite question, load from a fresh boot (name comes back), disc swap, Extras menu, dance game warning, title, menu, options, song list and play, empty Album.
-- Not seen: dance game how-to-play and cheer lines, its record and ranking screens, a filled Album, formatting a card, card errors.
+- Seen later, see point 2 above: cheer lines, records, rankings, filled Album, formatting. Not seen: messages for a failed load, save or format.
 - Left in Japanese: song title banners (SELECT_M.TPM items 9-15, RECORD.TPM, DEMO.TPM), song lyrics, movie credits, the Japanese game logo.
 - About 10 of 3,424 lines with the player's name pass 448 px with a 6-letter surname such as Tanaka, and are cut at the edge.
 - Emulator: `emu/seq.sh PREFIX STATE CMDS` makes a contact sheet, one shot per command. After `disc=2` the driver waits in real time, which the core needs. To reach Extras without finishing the game: load `s/T` (title menu), `hex=80010514:244c0180`, start a game and finish name entry. It then asks for Disc 2 and opens Extras.
@@ -52,3 +52,6 @@ Everything here is separate from the scene script and `DSV test4`, which is only
 - Checked: ffmpeg decodes the new files; all four play through in the emulator (played in place of the opening by changing the file name at 800701c4 in memory). Not reached by finishing a route.
 - Name sources: cast from Japanese Wikipedia; songwriters from squareenixmusic.com's page for this game's soundtrack.
 - Staff readings are the usual ones, not confirmed. Least certain: 酒見義敬 Sakami, 田中達大 Tatsuhiro, 高橋将喜 Masaki, 松本ドッペ Doppe, 伊藤祐毅 Yuki, 新里英之 Niizato, 山岸隆郎 Takao, 加藤尚志 Hisashi, 渡場雄 Yu Watariba, 新出慎一郎 Shinde, 山本暎哲 Eitetsu, 原子内利彦 Harakonai, 奥山貴生 Takao, 糸川幸良 Yukiyoshi, 北沢章子 Akiko, さゆ鈴 Sayurin, 竹広将史 Masashi Takehiro, 原田昌亮 Masaaki, and the five Korean names.
+
+## Release v0.5 (23 Dec 2026)
+Patches made from `DSV menus5` with `Work/tools/make_patches.sh "Work/menus/DSV menus5" v0.5`, in `Patches/v0.5` (full) and `Patches/v0.5 small` (credits movies left as in the original). All four rebuild their disc exactly. Checksums are in each README.txt. xdelta3 with a 1 GB window takes over 14 minutes and swaps; 128 MB takes about a minute and gives the same size.

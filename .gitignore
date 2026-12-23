@@ -19,6 +19,15 @@ Work/DSV*/
 Work/test*/
 Work/x1/
 Work/emu/progress/
+Work/emu/coverage/s5
+Work/emu/coverage/sup*/
+Work/emu/coverage/r/
+Work/emu/coverage/route/
+Work/emu/coverage/step/
+Work/emu/coverage/disc_*/
+Work/emu/coverage/flags2.json
+Work/emu/coverage/todo4
+*.mcr
 Work/menus/DSV*/
 Work/menus/emu/s/
 Work/menus/emu/sup*/

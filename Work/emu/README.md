@@ -17,6 +17,18 @@ Jump to any scene: at "is this OK?", `copyw=ADDR:80061544:8` with ADDR from `sce
 A saved state holds the program that was in memory. After changing the main program, start again from boot instead of loading an old state.
 `sheet.py OUT.png COLUMNS IMAGES...` makes a contact sheet at 4:3.
 
+More commands:
+- `hex=ADDR:BYTES` writes raw bytes in memory order (a MIPS word goes in lowest byte first); `ram=FILE` saves memory.
+- `route=...` and `until=...` play a full route; `explore=FRAMES:SEED:IDLE:PREFIX:ENTRY:FLAGFILE:BASESTATE` plays one scene again and again from a state at "is this OK?", tries every option of every menu, and gives each fresh start random story flags. FLAGFILE lines are `address size value value ...`; repeat a line to make it nearly certain, the last one wins. `SKIPDANCE=20` in the environment leaves most dances early, so more story is played.
+- Scripts for this are in `coverage/`: `ex.sh` (one scene), `flags2.py` (which flags a scene reads), `ana.py` (lines seen), `un.py SCENE` (unseen lines), `gate.py SCENE` (which flags stand in front of unseen lines), `reach.py v` (unseen lines, split into reachable and dead code), `pdisc.py` (test disc with a condition forced). Run them from inside `coverage/`. `ex.sh`, `rt.sh` and `step.sh` also need `s5` (a state saved at "is this OK?") and `sup0` (a folder of blank memory cards), which are not in the repository because a state holds game memory: make your own.
+- Useful addresses: 8006fd84 date (816 to 829, 2 bytes), 8006fd86 time of day, 8006fd98 result of the last dance, 80070684 last choice or scene step, 8001ac58 the "who should I call?" picker (its answer also goes to 80070684: 5 Homura, 11 Takumi, 12 Jun).
+
+## Results, 23 Dec 2026, afternoon (DSV menus5)
+- One full route to Hikari's ending, English credits and back to the title: passed.
+- All 76 story overlays played with many flag combinations: 9,650 of 9,851 distinct lines (98%) came up in English. No crash and no wrong text. "Stops" were only the opening movie, and the endings, which stay black after the credits because a jumped-to scene still sits in slot 80061544. With `hex=80061544:d0040180648a0980` after the jump, the Hikari, Kaori, Miho and Miyuki endings all return to the title. Endings need `disc=2` first.
+- The other 201 lines pass the automatic check (width, characters, labels) but were not seen; at least 34 of them sit in code the original game never runs.
+- Some choices are cut in the original and show as a blank row (sMy816 "Don't go", sMi822 and sMi826 option 2). With the condition forced they show and play correctly.
+
 ## Results, 23 Dec 2026 (DSV test4)
 - All 76 story overlays jumped to and auto-played for about 4 minutes of game time each, random choices, one run each: no crash, no garbled text found. 3,963 of 9,856 distinct English lines were reached; the rest are later branches. Screenshots were sampled, not all viewed.
 - A long wait with an empty box (sMa822, sMi827) is a dance sequence, not a hang.
