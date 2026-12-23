@@ -20,7 +20,7 @@ A saved state holds the program that was in memory. After changing the main prog
 More commands:
 - `hex=ADDR:BYTES` writes raw bytes in memory order (a MIPS word goes in lowest byte first); `ram=FILE` saves memory.
 - `route=...` and `until=...` play a full route; `explore=FRAMES:SEED:IDLE:PREFIX:ENTRY:FLAGFILE:BASESTATE` plays one scene again and again from a state at "is this OK?", tries every option of every menu, and gives each fresh start random story flags. FLAGFILE lines are `address size value value ...`; repeat a line to make it nearly certain, the last one wins. `SKIPDANCE=20` in the environment leaves most dances early, so more story is played.
-- Scripts for this are in `coverage/`: `ex.sh` (one scene), `flags2.py` (which flags a scene reads), `ana.py` (lines seen), `un.py SCENE` (unseen lines), `gate.py SCENE` (which flags stand in front of unseen lines), `reach.py v` (unseen lines, split into reachable and dead code), `pdisc.py` (test disc with a condition forced). Run them from inside `coverage/`. `ex.sh`, `rt.sh` and `step.sh` also need `s5` (a state saved at "is this OK?") and `sup0` (a folder of blank memory cards), which are not in the repository because a state holds game memory: make your own.
+- Scripts for this are in `coverage/`: `ex.sh` (one scene), `flags2.py` (which flags a scene reads), `ana.py` (lines seen), `un.py SCENE` (unseen lines), `gate.py SCENE` (which flags stand in front of unseen lines), `reach.py v` (unseen lines, split into reachable and dead code), `pdisc.py` (test disc with a condition forced). Run them from inside `coverage/`. The `.sh` scripts also need files that are not in the repository because they hold game data, so make your own: `s5` (a state saved at "is this OK?"), `sup0` (a folder of blank memory cards), `ov6/` (the scene files of the build), `route6/st41` and `route6/st53` (states saved during full routes), and `psx_v3` and `psx_v4` (compiled from `../psx.m`).
 - Useful addresses: 8006fd84 date (816 to 829, 2 bytes), 8006fd86 time of day, 8006fd98 result of the last dance, 80070684 last choice or scene step, 8001ac58 the "who should I call?" picker (its answer also goes to 80070684: 5 Homura, 11 Takumi, 12 Jun).
 
 ## Results, 23 Dec 2026, afternoon (DSV menus5)
@@ -36,3 +36,15 @@ More commands:
 
 ## Results, 23 Dec 2026, evening (DSV menus6, v0.5.1)
 Changed scenes (sShop, sMi823, sHmEnd), a new game from boot and the dance game (from sAs818) run in English. `python3 Work/tools/readback.py "Work/menus/DSV menus6"` found all 15,489 lines right on both discs.
+
+## Added 23 Dec 2026, evening
+Environment variables for `run.sh`: `PSX=FILE` another emulator binary; `OVDIR=FOLDER` names overlays in the log; `FORCE=FILE` lines of `address word` patched into the loaded scene; `WANT=FILE` stops and takes a picture when all these lines have shown (use 主役 for the player's name); `PICK="text|text"` menu options to prefer; `RFLAGS="day address value|..."` story flags to set on a day of a route.
+Scripts in `coverage/`: `rt.sh SEED` (random full route), `steer.sh`, `my.sh SEED FRAMES PICK` (full route with chosen options and good dance results), `fw.sh NAME FLAG SEED` (from 27 August to a phone-call ending, from `route6/st41`), `en.sh` (from `route6/st53`, the evening of the fireworks on Miyuki's route), `un6.sh` with `force/` (forces a branch to show an unseen line), `menus.py LOG` (menus and picks), `d.py`, `xref.py`.
+- How the endings are chosen: 80073ec4 is 3 when no partner is promised (set in sChange), 1 or 2 for the two partner routes (set in sMi821 by "Because I like Kotobuki-san"). Phone-call flags for 27 August: Akane 80073fb2, Hikari 80073f1c, Homura 80073fe4, Kaedeko 8007407a, Kotoko 80073f4e.
+- To show a memory card message: `hex=8002793c:NN001024` forces message NN.
+
+## Results, 23 Dec 2026, evening (DSV menus6, same text as v0.5.2)
+- 12 random full routes from the name screen to the title: all passed, all with Hikari's ending. Steered: Kaori, Miyuki, Kotoko as full routes; Akane, Hikari, Homura, Kaedeko, Kotoko from 27 August on.
+- All memory card messages shown, including failed save, load and format: English and inside their boxes.
+- Unseen lines down from 201 to 34, all in code the original never runs. Every line the game can show has now been seen in English (some with a branch forced). No text needed fixing.
+- On v0.5.2 (DSV menus7): start from power-on, one random full route (Hikari) and one steered full route to Miho's ending, all back to the title: passed. That makes all eight endings.

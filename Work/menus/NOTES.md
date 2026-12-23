@@ -58,3 +58,15 @@ Patches made from `DSV menus5` with `Work/tools/make_patches.sh "Work/menus/DSV 
 
 ## Release v0.5.1 (23 Dec 2026)
 Patches made from `DSV menus6` (built from `Work/DSV test5`), in `Patches/v0.5.1` and `Patches/v0.5.1 small`. `rebuild.sh` now writes `DSV test5`. What changed and why is in `CHANGELOG.md`.
+
+## Signs and logo in English (23 Dec 2026, evening): `DSV pics2`
+- Built from `Work/DSV test5`, so v0.5.1 plus pictures. `DSV pics1` is an earlier try of the same and can be deleted.
+- To include it in any build: just run `tools/build_menus.py SOURCE TARGET`. It picks up `out/*.BMP` and `out/*.TML` (48 scene/Album pictures, E_HM000, E_MY017, S_START00) and `out/mov/OPEN.STR`, `OPEN2.STR` (Disc 1 only).
+- Signs: `tools/signs.py [NAME...]` with the wording and coordinates in `tools/signjobs.py`. Run in `Work/menus`. Size and palette stay as they were.
+- Logo: `tools/logo.py` (title screen, `out/S_START00.TML`). For the openings: in `x/mov`, `openenc OPEN.STR avg oldlogo.yuv`, then `python3 tools/logo.py movie` in `Work/menus`, then `openenc OPEN.STR logo.raw ../../out/mov/OPEN.STR` and the same for OPEN2 (`tools/openenc.c`; compile with `clang -O2 -w`). It changes 73 frames at the end (1276-1348); all other video is untouched.
+- Checked in the emulator: both openings to the end (OPEN2 by writing its disc position 81130300 over OPEN's at 8000935c after about 900 frames), title screen, title menu, and all 48 pictures shown inside a scene (by swapping the file entry of M247_03A1 in memory; see `emu/bg.sh`). E_MY017 and E_HM000 were seen by playing sMy8162 and sHm818 through the dance. State `emu/s/k3s` is the "All right?" question, the right place for scene jumps.
+- Readings that are guesses: Madarao Highlands (真多羅尾高原駅), Mishina Beach (三品海岸駅).
+- Left in Japanese: the 大 crest on the diner curtain, print too small to read (train adverts, station boards, body of the arcade poster, two stalls in D203_06N2, the shrine pedestal, a flower board), the cut-off letters in M255_01A2, the lucky cat's coin, the small Album thumbnails, pictures the game never uses, lyrics.
+
+## Release v0.5.2 (23 Dec 2026)
+Patches made from `DSV menus7` (built from `Work/DSV test5`; the same discs as `DSV pics2`), in `Patches/v0.5.2` and `Patches/v0.5.2 small`: v0.5.1 plus the pictures. The small patch keeps the Japanese credits but has the English logo in the openings. Log in `CHANGELOG.md`.

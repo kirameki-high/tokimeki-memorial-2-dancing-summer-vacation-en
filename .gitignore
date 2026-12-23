@@ -22,7 +22,15 @@ Work/emu/progress/
 Work/emu/coverage/s5
 Work/emu/coverage/sup*/
 Work/emu/coverage/r/
-Work/emu/coverage/route/
+Work/emu/coverage/route*/
+Work/emu/coverage/states/
+Work/emu/coverage/ov6/
+Work/emu/coverage/psx_v*
+Work/emu/coverage/want/
+Work/emu/coverage/en/
+Work/emu/coverage/fw/
+Work/emu/coverage/rt_*.sh
+Work/emu/coverage/rt7_*.sh
 Work/emu/coverage/step/
 Work/emu/coverage/disc_*/
 Work/emu/coverage/flags2.json
