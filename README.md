@@ -4,8 +4,8 @@ Tools, English script and notes for an unofficial English translation of *Tokime
 Dancing Summer Vacation* (ときめきメモリアル2 Substories Dancing Summer Vacation, Konami / KCE Tokyo, 2000,
 PlayStation, two discs).
 
-**Version 0.5 (23 December 2026).** The whole game is translated. The patches are made and checked, but are not
-on this repository's Releases page yet.
+**Version 0.5 (23 December 2026).** The whole game is translated. Get the patches from the
+[Releases](https://github.com/kirameki-high/tokimeki-memorial-2-dancing-summer-vacation-en/releases) page.
 
 - In English: every scene (15,489 lines and choices), menus, memory card messages, name entry, the dance
   game's text and song titles, and the ending credits.
