@@ -4,8 +4,9 @@ Tools, English script and notes for an unofficial English translation of *Tokime
 Dancing Summer Vacation* (ときめきメモリアル2 Substories Dancing Summer Vacation, Konami / KCE Tokyo, 2000,
 PlayStation, two discs).
 
-**Version 0.5 (23 December 2026).** The whole game is translated. Get the patches from the
+**Version 0.5.1 (23 December 2026).** The whole game is translated. Get the patches from the
 [Releases](https://github.com/kirameki-high/tokimeki-memorial-2-dancing-summer-vacation-en/releases) page.
+What changed in each version is in [CHANGELOG.md](CHANGELOG.md).
 
 - In English: every scene (15,489 lines and choices), menus, memory card messages, name entry, the dance
   game's text and song titles, and the ending credits.
@@ -29,16 +30,18 @@ The Japanese PlayStation version, both discs, as BIN/CUE images. Only Track 1 of
 | Track 1 (MD5) | Disc 1 (SLPM-86549) | Disc 2 (SLPM-86550) |
 |---|---|---|
 | Original | `0205ef86f46ab9c7b35071c5b9f254e2` | `a17bd1fd9075077682f84cef181a6f41` |
-| v0.5 | `e17887483bfd64a5912b14e81cb1ccc6` | `5ae328a79a152c4bfd1bab2ace83fcb8` |
-| v0.5 small | `db08754c139e86a2f846f07bd31cae5c` | `8a295a26c759a4890cd3a77a80a8a22f` |
+| v0.5.1 | `2bec1fa18f24cdddcdb592de7e27ae3e` | `316de9e4da78bf5a096a1b0deb971a12` |
+| v0.5.1 small | `3a4184d0ae6c56537b3d7925e904b756` | `c80af7be57c65c6bee0bc745084110c5` |
 
 ## Installing a patch
+
+The patches go on the original Japanese discs, not on discs that already have an earlier version.
 
 1. Copy each disc's folder and work on the copy.
 2. Patch the `(Track 1).bin` file of each disc with the `.xdelta` file for the same disc:
 
    ```sh
-   xdelta3 -d -s "ORIGINAL Track 1.bin" "DSV-English-v0.5-disc1.xdelta" "NEW Track 1.bin"
+   xdelta3 -d -s "ORIGINAL Track 1.bin" "DSV-English-v0.5.1-disc1.xdelta" "NEW Track 1.bin"
    ```
 
 3. Put the new file in the copy under exactly the old name. The `.cue` and the other tracks stay as they are.
@@ -49,8 +52,9 @@ The Japanese PlayStation version, both discs, as BIN/CUE images. Only Track 1 of
 
 - The song lyrics, the game logo and signs in the backgrounds are still in Japanese.
 - Tested in OpenEmu's PlayStation core with a Japanese BIOS, not on a real PlayStation.
-- One route was played from start to ending. Playing the scenes one by one showed 9,650 of the 9,851 different
+- In v0.5, one route was played from start to ending. Playing the scenes one by one showed 9,650 of the 9,851 different
   lines (98%). The other 201 pass the automatic checks but were not seen on screen.
+  For v0.5.1 the changed scenes, a new game and the dance game were played again.
 - About 20 staff names in the credits are best guesses. They are listed in [Work/menus/NOTES.md](Work/menus/NOTES.md).
 - Memory card saves from the Japanese version have not been tested.
 
@@ -104,8 +108,10 @@ small one that leaves the credits movies in Japanese, and checks that each patch
 Steps 1 to 3 were run from only the files in this repository and the original discs on 23 December 2026, and
 every line read back correctly from the result. Steps 4 and 5 have only been run in the original working folder.
 
-A new build will not match the v0.5 checksums even with the same script. v0.5 was built before `build.py` placed
-equally long strings in a fixed order. The text is the same.
+The same script always gives the same discs. Steps 1 to 3 give exactly the build that v0.5.1 was made from.
+
+To check a finished build, `python3 Work/tools/readback.py "BUILD FOLDER"` reads every story line back out of both
+discs and compares it with the script.
 
 ## Changing a line
 

@@ -19,7 +19,7 @@ def patch(b):
     free=[[p,q] for p,q in POOL]
     for p,q in POOL: b[p-B:q-B]=bytes(q-p)
     at={}
-    for s in sorted(set(T.values()),key=lambda s:-len(s)):
+    for s in sorted(set(T.values()),key=lambda s:(-len(s),s)):
         g=min((x for x in free if x[1]-x[0]>len(s)),key=lambda x:x[1]-x[0]);at[s]=g[0]
         b[g[0]-B:g[0]-B+len(s)]=s;g[0]+=len(s)+1
     for a,s in T.items(): struct.pack_into('<I',b,a-B,at[s])

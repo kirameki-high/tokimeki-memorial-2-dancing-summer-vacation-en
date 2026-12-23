@@ -55,3 +55,6 @@ Everything here is separate from the scene script and `DSV test4`, which is only
 
 ## Release v0.5 (23 Dec 2026)
 Patches made from `DSV menus5` with `Work/tools/make_patches.sh "Work/menus/DSV menus5" v0.5`, in `Patches/v0.5` (full) and `Patches/v0.5 small` (credits movies left as in the original). All four rebuild their disc exactly. Checksums are in each README.txt. xdelta3 with a 1 GB window takes over 14 minutes and swaps; 128 MB takes about a minute and gives the same size.
+
+## Release v0.5.1 (23 Dec 2026)
+Patches made from `DSV menus6` (built from `Work/DSV test5`), in `Patches/v0.5.1` and `Patches/v0.5.1 small`. `rebuild.sh` now writes `DSV test5`. What changed and why is in `CHANGELOG.md`.

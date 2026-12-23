@@ -33,3 +33,6 @@ More commands:
 - All 76 story overlays jumped to and auto-played for about 4 minutes of game time each, random choices, one run each: no crash, no garbled text found. 3,963 of 9,856 distinct English lines were reached; the rest are later branches. Screenshots were sampled, not all viewed.
 - A long wait with an empty box (sMa822, sMi827) is a dance sequence, not a hang.
 - `%e` lines only show when the byte at 80070660 is 5 (EVS voice-name data loaded); that check is in the original code. Forced with `poke=80070660:$'\x05' poke=80073e68:Kenny`, the line shows correctly. An English player name also works: `poke=80070678:Ken` after the name is confirmed.
+
+## Results, 23 Dec 2026, evening (DSV menus6, v0.5.1)
+Changed scenes (sShop, sMi823, sHmEnd), a new game from boot and the dance game (from sAs818) run in English. `python3 Work/tools/readback.py "Work/menus/DSV menus6"` found all 15,489 lines right on both discs.
