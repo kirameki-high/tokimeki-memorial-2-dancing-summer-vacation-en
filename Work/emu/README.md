@@ -43,8 +43,8 @@ Scripts in `coverage/`: `rt.sh SEED` (random full route), `steer.sh`, `my.sh SEE
 - How the endings are chosen: 80073ec4 is 3 when no partner is promised (set in sChange), 1 or 2 for the two partner routes (set in sMi821 by "Because I like Kotobuki-san"). Phone-call flags for 27 August: Akane 80073fb2, Hikari 80073f1c, Homura 80073fe4, Kaedeko 8007407a, Kotoko 80073f4e.
 - To show a memory card message: `hex=8002793c:NN001024` forces message NN.
 
-## Results, 23 Dec 2026, evening (DSV menus6, same text as v0.5.2)
+## Results, 23 Dec 2026, evening (DSV menus6, same text as v0.6.0)
 - 12 random full routes from the name screen to the title: all passed, all with Hikari's ending. Steered: Kaori, Miyuki, Kotoko as full routes; Akane, Hikari, Homura, Kaedeko, Kotoko from 27 August on.
 - All memory card messages shown, including failed save, load and format: English and inside their boxes.
 - Unseen lines down from 201 to 34, all in code the original never runs. Every line the game can show has now been seen in English (some with a branch forced). No text needed fixing.
-- On v0.5.2 (DSV menus7): start from power-on, one random full route (Hikari) and one steered full route to Miho's ending, all back to the title: passed. That makes all eight endings.
+- On v0.6.0 (DSV menus7): start from power-on, one random full route (Hikari) and one steered full route to Miho's ending, all back to the title: passed. That makes all eight endings.

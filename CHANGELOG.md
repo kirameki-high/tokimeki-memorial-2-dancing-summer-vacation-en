@@ -1,10 +1,17 @@
 # Changelog: Dancing Summer Vacation English translation
 
-## v0.5.2 (23 December 2026)
+Version numbers follow semantic versioning (MAJOR.MINOR.PATCH), as Craig asked on 24 December 2026:
+- PATCH (0.6.0 to 0.6.1): only fixes, such as spellings, wording or bugs.
+- MINOR (0.6.0 to 0.7.0): something new in English, such as more pictures, or a new feature.
+- MAJOR: 1.0.0 is the first finished release. After that, a new major number is for a change that breaks something for players, such as old saves.
+- The number is the same on the patch folder, patch files, zip, read-me and this log. A published version is never changed; a fix gets a new number. Build folders keep their own names, listed under each version. v0.5 counts as 0.5.0.
+
+## v0.6.0 (23 December 2026)
 - Background signs and the game logo (title screen and opening movies) are now in English. Wording: `Work/menus/SIGNS.md`.
 - No story text changed since v0.5.1. A search of the program files found only song lyrics (kept in Japanese on purpose), an unused developer menu and one unused line still in Japanese.
 - Patch sizes: full 82 MB and 81 MB; small 2.4 MB and 1.4 MB (v0.5.1 small was 0.7 MB and 1.2 MB).
-- Checked: all 15,489 lines read back correctly on both discs; all four patches rebuild their disc exactly. All eight endings were reached, with credits and the return to the title screen (two full routes on v0.5.2, the others on v0.5.1, which has the same text). The test tool set some dance results and phone calls by itself. Every line the original game can show was seen on screen in English, some of them by forcing a scene to its unusual branch.
+- Checked: all 15,489 lines read back correctly on both discs; all four patches rebuild their disc exactly. All eight endings were reached, with credits and the return to the title screen (two full routes on v0.6.0, the others on v0.5.1, which has the same text). The test tool set some dance results and phone calls by itself. Every line the original game can show was seen on screen in English, some of them by forcing a scene to its unusual branch.
+- Called v0.5.2 for a few hours before release; renumbered because the English pictures are new content. The files inside did not change.
 - Build: `Work/menus/DSV menus7`, made from `Work/DSV test5`. Checksums are in the README.txt beside each patch.
 
 ## v0.5.1 (23 December 2026)

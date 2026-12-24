@@ -68,5 +68,5 @@ Patches made from `DSV menus6` (built from `Work/DSV test5`), in `Patches/v0.5.1
 - Readings that are guesses: Madarao Highlands (真多羅尾高原駅), Mishina Beach (三品海岸駅).
 - Left in Japanese: the 大 crest on the diner curtain, print too small to read (train adverts, station boards, body of the arcade poster, two stalls in D203_06N2, the shrine pedestal, a flower board), the cut-off letters in M255_01A2, the lucky cat's coin, the small Album thumbnails, pictures the game never uses, lyrics.
 
-## Release v0.5.2 (23 Dec 2026)
-Patches made from `DSV menus7` (built from `Work/DSV test5`; the same discs as `DSV pics2`), in `Patches/v0.5.2` and `Patches/v0.5.2 small`: v0.5.1 plus the pictures. The small patch keeps the Japanese credits but has the English logo in the openings. Log in `CHANGELOG.md`.
+## Release v0.6.0 (23 Dec 2026)
+Patches made from `DSV menus7` (built from `Work/DSV test5`; the same discs as `DSV pics2`), in `Patches/v0.6.0` and `Patches/v0.6.0 small`: v0.5.1 plus the pictures. The small patch keeps the Japanese credits but has the English logo in the openings. Log in `CHANGELOG.md`. First named v0.5.2. How to number the next version is at the top of `CHANGELOG.md`.
