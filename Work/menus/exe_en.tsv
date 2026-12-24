@@ -1,6 +1,6 @@
 # address	mode	English	(mode: n = narrow font, f = wide letters, one per 16 px cell; p = must stay in its own slot; m = map label, padded so its box fits)
-80010748	f	←→ Volume
-80010760	f	←→ On/Off
+80010748	f	　　　Volume
+80010760	f	　　　On/Off
 80010778	m	Karaoke
 8001078c	m	Shopping District
 8001079c	m	Burger Shop

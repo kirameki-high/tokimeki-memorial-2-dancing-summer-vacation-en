@@ -4,7 +4,7 @@ Tools, English script and notes for an unofficial English translation of *Tokime
 Dancing Summer Vacation* (ときめきメモリアル2 Substories Dancing Summer Vacation, Konami / KCE Tokyo, 2000,
 PlayStation, two discs).
 
-**Version 0.7.0 (24 December 2026).** The whole game is translated. Get the patches from the
+**Version 0.7.1 (24 December 2026).** The whole game is translated. Get the patches from the
 [Releases](https://github.com/kirameki-high/tokimeki-memorial-2-dancing-summer-vacation-en/releases) page.
 What changed in each version, and how versions are numbered, is in [CHANGELOG.md](CHANGELOG.md).
 
@@ -35,6 +35,8 @@ The Japanese PlayStation version, both discs, as BIN/CUE images. Only Track 1 of
 | Track 1 (MD5) | Disc 1 (SLPM-86549) | Disc 2 (SLPM-86550) |
 |---|---|---|
 | Original | `0205ef86f46ab9c7b35071c5b9f254e2` | `a17bd1fd9075077682f84cef181a6f41` |
+| v0.7.1 | `69af262d349dc48dc3872e5ae569d7bf` | `28f28658db9d246affee338833a3fc70` |
+| v0.7.1 small | `5de2e646c1b8f76180294d6c02fdf622` | `5048ae99c09861e5b8db8528951f5aff` |
 | v0.7.0 | `2f2b2cf89a7be3edef784deea4c13ae4` | `960cdd1300713f77e22e3ce73a657aed` |
 | v0.7.0 small | `fd2528f31b40217f5fa5dddf1242a721` | `610a7eb5616524a88b71426605335442` |
 | v0.6.0 | `3e8ef9c4b1a533d9f79d6bb5713105a1` | `b30f03f7649d074f3cae90f3ccb56cc1` |
@@ -48,7 +50,7 @@ The patches go on the original Japanese discs, not on discs that already have an
 2. Patch the `(Track 1).bin` file of each disc with the `.xdelta` file for the same disc:
 
    ```sh
-   xdelta3 -d -s "ORIGINAL Track 1.bin" "DSV-English-v0.7.0-disc1.xdelta" "NEW Track 1.bin"
+   xdelta3 -d -s "ORIGINAL Track 1.bin" "DSV-English-v0.7.1-disc1.xdelta" "NEW Track 1.bin"
    ```
 
 3. Put the new file in the copy under exactly the old name. The `.cue` and the other tracks stay as they are.
@@ -60,7 +62,8 @@ The patches go on the original Japanese discs, not on discs that already have an
 
 - The song lyrics are still in Japanese, and so is some very small or cut-off print in the pictures
   ([Work/menus/SIGNS.md](Work/menus/SIGNS.md) lists it).
-- Tested in OpenEmu's PlayStation core with a Japanese BIOS, not on a real PlayStation.
+- Tested in OpenEmu's PlayStation core and RetroArch's DuckStation core with a Japanese BIOS, not on a real
+  PlayStation.
 - All eight endings were reached, with some dance results and phone calls set by the test tool. Two were played as
   full routes on v0.6.0. The other six were reached on v0.5.1, which has the same story text.
 - Every line the original game can show was seen on screen in English, some of them by forcing a scene to an unusual
@@ -79,7 +82,7 @@ The patches go on the original Japanese discs, not on discs that already have an
 | `handoff/` | Numbered notes (disc analysis, first build, narrow font, workflow), file lists, and tools that read the discs. Its `README.md` was written before translation began |
 | `Work/tools/` | Checks the script, adds the narrow font, builds the discs and makes the patches |
 | `Work/menus/` | Menu, name entry, dance game, song title, sign, logo and credits work. Start with `NOTES.md`; the sign wording is in `SIGNS.md` and the staff names in `STAFF.md` |
-| `Work/emu/` | Runs a build without a window for testing (macOS, uses OpenEmu's own emulator core and BIOS) |
+| `Work/emu/` | Runs a build without a window for testing (macOS, uses OpenEmu's own emulator core and BIOS, or a RetroArch core) |
 
 The folder names match the working folder on purpose: the tools find each other by these paths.
 

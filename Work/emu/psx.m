@@ -101,17 +101,50 @@ static void until(int frames,int seed,NSString*txt){srand(seed);int disc=1;for(i
   if(nc>1){run(20);t+=20;nc=G16(0x8006fda0);for(int i=0;i<nc&&i<20;i++)if(strstr((char*)&G8(0x80071a40+i*258),[txt cStringUsingEncoding:NSShiftJISStringEncoding])){printf("menu found at frame %d\n",t);return;}int o=rand()%nc;while(o--){tap(btn(@"down"),4,10);t+=14;}}
   tap(btn(@"circle"),4,16);t+=20;char*r=(char*)&G8(0x80072e68);char*q=0;for(int i=0;i<3&&!q;i++)q=strstr(r+i*256,"DISC ");if(q){int d=q[5]-'0';if(d!=disc&&d>0&&d<3){setdisc(d);disc=d;}}}}
  puts("menu not found");}
+// A second emulator behind the same commands: LR=/path/to/core_libretro.dylib uses a libretro core (tried: RetroArch's duckstation_libretro, software renderer) instead of OpenEmu's.
+// LRSYS=folder with the BIOS (scph5500.bin). LROPT="key=value;key=value" changes core options. Memory cards go to SUP. Its saved states are its own.
+typedef struct{const char*k,*d,*i;struct{const char*v,*l;}v[128];const char*def;}LOpt;typedef struct{const char*path;const void*data;size_t size;const char*meta;}LGame;
+typedef struct{bool(*eject)(bool);bool(*ejected)(void);unsigned(*index)(void);bool(*setindex)(unsigned);unsigned(*count)(void);}LDisk;
+static struct{void(*run)(void);size_t(*size)(void);bool(*ser)(void*,size_t),(*unser)(const void*,size_t);}lr;
+static LDisk ld;static NSMutableDictionary*lopt;static int lfmt,lw,lh,lkeys;static const int lmap[16]={4,5,6,7,9,8,0,1,10,12,14,11,13,15,3,2};
+static void llog(int l,const char*f,...){if(l<(getenv("LRLOG")?0:2))return;va_list a;va_start(a,f);vprintf(f,a);va_end(a);}
+static bool lenv(unsigned c,void*d){switch(c&0xffff){case 3:*(bool*)d=true;return true;case 9:*(const char**)d=getenv("LRSYS")?:[bios UTF8String];return true;case 31:*(const char**)d=[sup UTF8String];return true;
+ case 10:lfmt=*(int*)d;return true;case 13:case 58:ld=*(LDisk*)d;return true;case 27:*(void**)d=llog;return true;case 52:*(unsigned*)d=1;return true;case 17:*(bool*)d=false;return true;
+ case 54:d=*(void**)d;case 53:for(LOpt*o=d;o->k;o++)lopt[@(o->k)]=@(o->def?:"");return true;
+ case 15:{struct{const char*k,*v;}*q=d;NSString*s=lopt[@(q->k)];q->v=s?[s UTF8String]:0;return s!=nil;}}return false;}
+static void lvid(const void*p,unsigned w,unsigned h,size_t pitch){if(!p||w>1024||h>1024)return;lw=w;lh=h;for(unsigned y=0;y<h;y++){const uint8_t*s=(const uint8_t*)p+y*pitch;uint8_t*q=buf+y*4096;
+ if(lfmt==1)memcpy(q,s,w*4);else for(unsigned x=0;x<w;x++,q+=4){unsigned v=((const uint16_t*)s)[x];if(lfmt==2){q[2]=v>>11<<3;q[1]=(v>>5&63)<<2;}else{q[2]=(v>>10&31)<<3;q[1]=(v>>5&31)<<3;}q[0]=(v&31)<<3;}}}
+static void laud(int16_t a,int16_t b){}static size_t laub(const int16_t*d,size_t n){return n;}static void lpoll(void){}
+static int16_t linp(unsigned port,unsigned dev,unsigned i,unsigned id){return port==0&&(dev&255)==1&&id<16?lkeys>>id&1:0;}
+@interface LRCore:NSObject @end
+@implementation LRCore
+-(void)executeFrame{lr.run();}-(Sz)bufferSize{return(Sz){1024,1024};}-(Rc)screenRect{return(Rc){0,0,{lw,lh}};}
+-(NSData*)serializeStateWithError:(NSError**)e{NSMutableData*d=[NSMutableData dataWithLength:lr.size()];return lr.ser(d.mutableBytes,d.length)?d:nil;}
+-(BOOL)deserializeState:(NSData*)d withError:(NSError**)e{return d&&lr.unser(d.bytes,d.length);}
+-(void)setDisc:(NSUInteger)n{bool a=ld.eject(true);for(int i=0;i<60;i++)lr.run();bool b=ld.setindex((unsigned)n-1),c=ld.eject(false);if(!a||!b||!c||ld.index()!=n-1)printf("DISC CHANGE FAILED %d%d%d\n",a,b,c);}
+-(void)didPushPSXButton:(int)b forPlayer:(NSUInteger)p{lkeys|=1<<lmap[b];}-(void)didReleasePSXButton:(int)b forPlayer:(NSUInteger)p{lkeys&=~(1<<lmap[b]);}
+@end
+static int lrstart(const char*so,const char*game){void*h=dlopen(so,RTLD_NOW|RTLD_LOCAL);if(!h){puts(dlerror());return 0;}
+#define S(n) dlsym(h,"retro_" n)
+ lopt=[NSMutableDictionary new];buf=calloc(1024*1024,4);((void(*)(void*))S("set_environment"))(lenv);
+ lopt[@"duckstation_GPU.Renderer"]=@"Software";lopt[@"duckstation_Display.ShowOSDMessages"]=@"false";
+ for(NSString*o in[@(getenv("LROPT")?:"")componentsSeparatedByString:@";"]){NSArray*w=[o componentsSeparatedByString:@"="];if(w.count==2)lopt[w[0]]=w[1];}
+ ((void(*)(void*))S("set_video_refresh"))(lvid);((void(*)(void*))S("set_audio_sample"))(laud);((void(*)(void*))S("set_audio_sample_batch"))(laub);((void(*)(void*))S("set_input_poll"))(lpoll);((void(*)(void*))S("set_input_state"))(linp);
+ lr.run=S("run");lr.size=S("serialize_size");lr.ser=S("serialize");lr.unser=S("unserialize");((void(*)(void))S("init"))();
+ LGame g={game};if(!((bool(*)(LGame*))S("load_game"))(&g)){puts("the core could not load the game");return 0;}
+ ((void(*)(unsigned,unsigned))S("set_controller_port_device"))(0,1);ram=((void*(*)(unsigned))S("get_memory_data"))(2);printf("ram %p size %zu discs %u\n",ram,((size_t(*)(unsigned))S("get_memory_size"))(2),ld.count?ld.count():0);core=[LRCore new];return ram!=0;}
 int main(int c,char**v){@autoreleasepool{
  NSString*P=[NSHomeDirectory() stringByAppendingPathComponent:@"Library/Application Support/OpenEmu"];bios=[P stringByAppendingPathComponent:@"BIOS"];
  sup=[NSString stringWithUTF8String:v[1]];[[NSFileManager defaultManager]createDirectoryAtPath:sup withIntermediateDirectories:YES attributes:nil error:nil];
+ NSError*e=nil;if(getenv("LR")){if(!lrstart(getenv("LR"),v[2]))return 1;}else{
  if(!dlopen("/Applications/OpenEmu.app/Contents/Frameworks/OpenEmuBase.framework/Versions/A/OpenEmuBase",RTLD_NOW|RTLD_GLOBAL)){puts(dlerror());return 1;}
- NSBundle*b=[NSBundle bundleWithPath:[P stringByAppendingPathComponent:@"Cores/Mednafen.oecoreplugin"]];NSError*e=nil;if(![b loadAndReturnError:&e]){NSLog(@"%@",e);return 1;}
+ NSBundle*b=[NSBundle bundleWithPath:[P stringByAppendingPathComponent:@"Cores/Mednafen.oecoreplugin"]];if(![b loadAndReturnError:&e]){NSLog(@"%@",e);return 1;}
  Class M=NSClassFromString(@"MednafenGameCore");Class K=objc_allocateClassPair(M,"QuietCore",0);
  class_addMethod(K,@selector(supportDirectoryPath),(IMP)sp,"@@:");class_addMethod(K,@selector(batterySavesDirectoryPath),(IMP)sp,"@@:");class_addMethod(K,@selector(biosDirectoryPath),(IMP)bp,"@@:");objc_registerClassPair(K);
  ram=(uint8_t*)(__bridge void*)M-0xe1bee8+0xe43cc0;
  core=[[K alloc]init];[core setSystemIdentifier:@"openemu.system.psx"];[core setSystemRegion:@"Japan"];
  if(![core loadFileAtPath:[NSString stringWithUTF8String:v[2]] error:&e]){NSLog(@"load failed %@",e);return 1;}
- [core setupEmulation];Sz z=[core bufferSize];buf=calloc(z.w*z.h,8);const void*g=[core getVideoBufferWithHint:buf];if(g&&g!=buf)buf=(uint8_t*)g;
+ [core setupEmulation];Sz z=[core bufferSize];buf=calloc(z.w*z.h,8);const void*g=[core getVideoBufferWithHint:buf];if(g&&g!=buf)buf=(uint8_t*)g;}
  for(int i=3;i<c;i++)@autoreleasepool{NSArray*k=[[NSString stringWithUTF8String:v[i]]componentsSeparatedByString:@"="];NSString*o=k[0];NSString*a=k.count>1?k[1]:@"";NSArray*t=[a componentsSeparatedByString:@":"];
   int(^n)(int,int)=^(int j,int d){return(int)t.count>j?[t[j] intValue]:d;};
   if([o isEqual:@"run"])run([a intValue]);else if([o isEqual:@"tap"])tap(btn(t[0]),n(1,6),n(2,30));

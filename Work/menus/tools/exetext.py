@@ -47,6 +47,8 @@ def patch(exe):
         if m in('n','np') and '%' not in t and a!=0x8001093c and len(jp)>2 and jp[:2]!=b'\x82\x81' and width(t)>len(jp)*8: bad.append((hex(a),t,width(t),len(jp)*8))
         if (m=='n' and a>=0x80011000 or 0x80010828<=a<=0x80010894) and '%' not in t:       # box width = string length: leave room for the text and the card icon
             while len(c.encode('cp932'))*8<width(t)+(24 if t[0]=='　' else 8): c+=' '
+        if a in (0x80010f0c,0x80010f2c,0x80010f4c):                      # volume lines: as long as the original, they keep the Options box wide when there is no vibration line (plain controller)
+            c+=' '*(len(jp)-len(c.encode('cp932')))
         d=c.encode('cp932')+b'\0'
         b[o:end]=bytes(end-o)
         if m=='f' and max(len(t),1)>32: bad.append((hex(a),t))

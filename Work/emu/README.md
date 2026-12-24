@@ -53,3 +53,10 @@ Scripts in `coverage/`: `rt.sh SEED` (random full route), `steer.sh`, `my.sh SEE
 - Passed: a save from 8/16 (played to Hikari's ending on v0.6.0) and one from 8/25 (to Kaori's ending on v0.6.1), saving beside and over a Japanese save, Extras and Album from a finished Japanese game's system file. Name used: surname 以い企, given name ソ噌そ (its first letter ends in the byte 5C). Not tested: EVS and main-game data.
 - To move a card between builds, rename its `.0.mcr`/`.1.mcr` files to the new playlist name. After loading, check the name (80070670, 80070678) and date (8006fd84) before trusting a run: a missed key press starts a new game instead.
 - `PICK` and `until` compare as Shift-JIS, and the disc swap is also recognised in the original Japanese game, so `route` works there.
+
+## Second emulator, 24 Dec 2026: DuckStation (RetroArch core)
+`psx` can also drive a libretro core with the same commands: `LR=/path/duckstation_libretro.dylib LRSYS=FOLDER SUP=CARDS run.sh GAME.m3u ...`. LRSYS holds the BIOS as `scph5500.bin`. `LROPT="key=value;..."` changes core options, `LRLOG=1` shows the core's log. It uses the software renderer, a plain controller (no vibration, unlike the OpenEmu core), its own saved states, and cards named `NAME_1.mcd` (same format as `.mcr`).
+- Passed on v0.7.0: name entry, save and reload, two full routes to Hikari's ending with the disc change, dances, credits and return to the title.
+- Found there: the Options box was too narrow with a plain controller. Fixed in v0.7.1.
+- Passed on v0.7.1: Options with both controller types, Extras, one song in the dance game, Album. One full route from power-on to Hikari's ending and back to the title.
+- An empty Record screen shows no song titles in the Japanese original either.

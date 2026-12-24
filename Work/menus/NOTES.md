@@ -80,3 +80,6 @@ Patches made from `Work/menus/DSV v0.6.1` (built from `Work/DSV test5`), in `Pat
 
 ## Release v0.7.0 (24 Dec 2026)
 English logo on empty Album slots: `tools/nowpri.py` (run in `Work/menus`) writes `out/S_NOWPRI.BMP`, and `build_menus.py` picks it up. It fits the Japanese title logo to the old picture for place and fading, then draws the English letters there. Patches from `Work/menus/DSV v0.7.0` in `Patches/v0.7.0` and `Patches/v0.7.0 small`. The full build ran with an almost final picture; the final one was then written over it in both discs (a rebuild gives the same result). Screenshot: `album-v0.7.0.png`.
+
+## Release v0.7.1 (24 Dec 2026)
+Options menu fixes in `exe_en.tsv` (hints start with three wide spaces, where the button picture goes) and `tools/exetext.py` (volume lines padded to the original length: the box is as wide as its longest line, and the vibration line is only there with a DualShock). Patches from `Work/menus/DSV v0.7.1`.

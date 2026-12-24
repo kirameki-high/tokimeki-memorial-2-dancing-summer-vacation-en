@@ -6,6 +6,15 @@ Version numbers follow semantic versioning (MAJOR.MINOR.PATCH), as Craig asked o
 - MAJOR: 1.0.0 is the first finished release. After that, a new major number is for a change that breaks something for players, such as old saves.
 - The number is the same on the patch folder, patch files, zip, read-me and this log. A published version is never changed; a fix gets a new number. Build folders keep their own names, listed under each version. v0.5 counts as 0.5.0.
 
+## v0.7.1 (24 December 2026)
+- Fixed: with a plain controller (no vibration) the Options box was too narrow. "Load Game" and "Load EVS" were cut off and the volume bars stuck out. The original pads its volume lines with spaces to keep the box wide; the English ones now do the same. This bug was in every earlier version.
+- Fixed: a stray arrow beside the button picture in the Volume and On/Off hints.
+- No story text or pictures changed. Against v0.7.0 only the main program differs, on both discs.
+- Tested for the first time in a second emulator, RetroArch's DuckStation core (2021 version): three full routes, two on v0.7.0 and one from power-on on v0.7.1, all to Hikari's ending with the disc change, credits and return to the title. Saving, loading, Extras, the dance game and the Album work there too.
+- Checked: Options with both controller types; all 15,489 lines read back correctly on both discs; all four patches rebuild their disc exactly.
+- Not tested: main Tokimeki Memorial 2 save data and EVS data, and a real console.
+- Build: `Work/menus/DSV v0.7.1`, made from `Work/DSV test5`. Checksums are in the README.txt beside each patch.
+
 ## v0.7.0 (24 December 2026)
 - The faint game logo on empty Album slots is now in English, drawn like the English logo on the title screen. It is one picture, `S_NOWPRI.BMP`, used for every empty slot.
 - Includes the nine corrected names of v0.6.1. Craig chose to skip publishing v0.6.1 and go straight to this version.
