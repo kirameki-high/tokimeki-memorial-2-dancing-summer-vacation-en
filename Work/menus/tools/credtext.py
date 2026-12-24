@@ -3,25 +3,25 @@ import sys
 from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageChops
 W,SH,Z=272,5600,4
 B='/System/Library/Fonts/Supplemental/Arial Bold.ttf'
-SF='(Studio Forma)'
+SF='(Studio Foma)'
 # y, then: H heading / C centred / P role + name / N name / S small line under a name / R role line only
 L=[(430,'H','Voice Cast')]
 for y,a,b in ((482,'Miyuki Kotobuki','Naoko Takano'),(512,'Miho / Maho Shirayuki','Hikari Tachibana'),(540,'Kaori Yae','Kazusa Murai'),(568,'Hikari Hinomoto','Junko Noda'),(596,'Kotoko Minazuki','Mami Kosuge'),(624,'Akane Ichimonji','Mayumi Nomura'),(652,'Homura Akai','Motoko Kumai'),(680,'Kaedeko Sakura','Chiaki Maeda'),(708,'Mei Ijuin','Yukari Tamura'),(744,'Takumi Sakaki','Yuki Masuda'),(772,'Junichiro Hokari','Kenji Nojima'),(800,'Maeka Kudanshita','Miho Yamada'),(841,'Yuko Asahina','Yoko Teppozuka'),(868,'Yuina Himoo','Tomoko Naka'),(897,"Miyuki's Mom",'Emi Motoi')):L.append((y,'P',a,b))
 L+=[(930,'C','Ben Takada'),(958,'C','Masaya Hashimoto'),(986,'C','Yasuyuki Matsui'),
-(1139,'H','Staff'),(1181,'H','Main Story Unit'),(1227,'P','Production','Studio Forma'),
+(1139,'H','Staff'),(1181,'H','Main Story Unit'),(1227,'P','Production','Studio Foma'),
 (1256,'P','Game Design','Yasuhiro Iwata'),(1271,'R','& Scenario'),(1271,'S',SF),
-(1303,'P','Programming','Yoshitaka Sakami'),(1319,'S',SF),(1341,'N','Yoshihisa Segawa'),(1358,'S','(Dengakusha)'),
-(1389,'P','Animation','Tatsuhiro Tanaka'),(1406,'R','Tools'),(1406,'S','(Dengakusha)'),
-(1437,'P','Graphics','Masaki Takahashi'),(1453,'S',SF),(1475,'N','Junpei Kato'),(1492,'S',SF),(1513,'N','Shintaro Watanabe'),(1529,'S',SF),(1551,'N','Hatsumi Yamaguchi'),(1574,'N','Yoshihisa Segawa'),
+(1303,'P','Programming','Yoshitaka Sakemi'),(1319,'S',SF),(1341,'N','Yoshihisa Segawa'),(1358,'S','(Denrakusha)'),
+(1389,'P','Animation','Tatsuhiro Tanaka'),(1406,'R','Tools'),(1406,'S','(Denrakusha)'),
+(1437,'P','Graphics','Masayoshi Takahashi'),(1453,'S',SF),(1475,'N','Junpei Kato'),(1492,'S',SF),(1513,'N','Shintaro Watanabe'),(1529,'S',SF),(1551,'N','Hatsumi Yamaguchi'),(1574,'N','Yoshihisa Segawa'),
 (1610,'P','Character Design &','Akira Otsuka'),(1626,'R','Animation Director'),(1626,'S','(Studio Kikan)'),
 (1655,'P','Layout & Direction','Junichi Watanabe'),(1669,'S',SF),(1702,'P','Key Animation','Yuji Takahashi'),(1717,'S',SF),(1739,'N','Akira Otsuka'),
 (1776,'c','In-betweens & Digital Paint'),(1798,'C','Buyuu'),(1835,'c','In-betweens'),(1857,'C','Studio Kikan'),(1873,'c','Tatsuya Kawashima   Doppe Matsumoto'),(1889,'c','Yuki Ito   Yoko Ariizumi'),
 (1928,'P','Art Director','Shigemi Ikeda'),(1944,'S','(Atelier Musa)'),(1974,'c','Backgrounds'),(1996,'C','Jiwoo Animation'),(2012,'c','Park Myung-sik   Lim Kyung-hwa'),(2028,'c','Lim Jung-chul   Han Eun-sil   Choi Kwang-seok'),
-(2072,'P','Animation Assistance','Studio Kikan'),(2096,'P','Production Manager','Osamu Shimizu'),(2116,'N','Hideyuki Niizato'),
+(2072,'P','Animation Assistance','Studio Kikan'),(2096,'P','Production Manager','Osamu Shimizu'),(2116,'N','Hideyuki Niisato'),
 (2187,'H','Opening Movie'),(2219,'P','Production','Studio Kikan'),(2247,'R','Recompositing &'),(2255,'N','Junichi Watanabe'),(2261,'R','Digital Effects'),
-(2308,'H','Mini-Game Unit'),(2339,'P','Programming','Takao Yamagishi'),(2362,'N','Hisashi Kato'),(2385,'N','Yu Watariba'),(2415,'P','Design','Rieko Komatsubara'),(2438,'N','Toshiharu Furukawa'),(2461,'N','Shinichiro Shinde'),(2491,'P','Step Charts','Shinichiro Shinde'),(2514,'N','Yoko Yanagisawa'),(2537,'N','Rieko Komatsubara'),(2567,'P','Sound','Osamu Kasai'),(2590,'N','Nobuhiko Matsufuji'),
+(2308,'H','Mini-Game Unit'),(2339,'P','Programming','Takao Yamagishi'),(2362,'N','Hisashi Kato'),(2385,'N','Yuu Watashiba'),(2415,'P','Design','Rieko Komatsubara'),(2438,'N','Toshiharu Furukawa'),(2461,'N','Shinichiro Niide'),(2491,'P','Step Charts','Shinichiro Niide'),(2514,'N','Yoko Yanagisawa'),(2537,'N','Rieko Komatsubara'),(2567,'P','Sound','Osamu Kasai'),(2590,'N','Nobuhiko Matsufuji'),
 (2618,'c','Special Thanks'),(2635,'c','U1-ASAMi  Yukihiro Yamazaki  Rei Yamashita  Kaname Tanaka'),(2653,'c','Tadashi Yamauchi  Eitetsu Yamamoto  Keiko Yamazaki  Taku'),
-(2716,'H','Sound Unit'),(2747,'R','Sound Driver'),(2754,'N','Osamu Kasai'),(2761,'R','Programming'),(2788,'P','Sound Production','Atsushi Sato'),(2818,'P','Sound Production','Studio Forma'),(2849,'P','Sound Director','Yasuhiro Iwata'),(2878,'P','Recording Engineers','Osamu Takizawa'),(2901,'N','Toshihiko Harakonai'),(2932,'P','Voice Editing','Ryosuke Mayuzumi'),(2954,'N','Satoru Tsugawa'),(2978,'N','Takao Okuyama'),(3008,'P','Sound Effects','Ryosuke Mayuzumi'),(3038,'P','Sound Effect Sources','Yukiyoshi Itokawa'),(3067,'P','Voice Recording','Akiko Kitazawa'),(3084,'R','Coordinator'),(3084,'S','(Aoni Production)'),
+(2716,'H','Sound Unit'),(2747,'R','Sound Driver'),(2754,'N','Osamu Kasai'),(2761,'R','Programming'),(2788,'P','Sound Production','Atsushi Sato'),(2818,'P','Sound Production','Studio Foma'),(2849,'P','Sound Director','Yasuhiro Iwata'),(2878,'P','Recording Engineers','Osamu Takizawa'),(2901,'N','Toshihiko Harashinai'),(2932,'P','Voice Editing','Ryosuke Mayuzumi'),(2954,'N','Satoru Tsugawa'),(2978,'N','Takao Okuyama'),(3008,'P','Sound Effects','Ryosuke Mayuzumi'),(3038,'P','Sound Effect Sources','Yukiyoshi Itokawa'),(3067,'P','Voice Recording','Akiko Kitazawa'),(3084,'R','Coordinator'),(3084,'S','(Aoni Production)'),
 (3119,'P','Cooperation','Aoni Production'),(3141,'N','Arts Vision'),(3164,'N','Sigma Seven'),(3186,'N','81 Produce'),(3209,'N','Haikyo'),(3231,'N','Ezaki Production'),(3254,'N','Production Baobab'),
 (3338,'H','Vocal Songs')]
 def song(y,head,title,l,m,a,v,d):   # d = the four line positions
@@ -50,7 +50,7 @@ T+=mix('Hero',None,'Hiroaki Miura','H\u039bL','Yoko Teppozuka',(4365,0,4389,4408
 T+=mix('Hero','dancing summer mix english ver.','Donna Burke','H\u039bL','Donna Burke',(4480,4496,4517,4536,4556,4576))
 T+=mix('God of Courage',D+'06','Masashi Takehiro','Koichi Namiki','Junko Noda',(4607,4623,4643,4662,4682,4702))
 T+=mix('Glad I Met You',D+'07','Masashi Takehiro','Koichi Namiki','Junko Noda',(4735,4750,4770,4789,4809,4829))
-T+=[(4876,'c','Vocal Song Production Assistance'),(4897,'C','Shigeru Fukutake'),(4914,'c','(KME)'),(4933,'C','Kazumi Saito'),(4949,'c','(KME)'),(4968,'C','Sumiko Shindo'),(4984,'c','(KME)'),
+T+=[(4876,'c','Vocal Song Production Assistance'),(4897,'C','Shigeru Fukutake'),(4914,'c','(KME)'),(4933,'C','Hitomi Saito'),(4949,'c','(KME)'),(4968,'C','Sumiko Shindo'),(4984,'c','(KME)'),
 (5041,'P','Package Design','Nobuyo Takeda'),(5074,'P','Public Relations','Yoko Sekiguchi'),(5097,'N','Hiroki Tabata'),(5130,'P','Debug Manager','Tatsuhiko Urushibara'),(5163,'P','Schedule Manager','Masaaki Harada'),(5232,'P','Director','Shinsuke Nishiura'),(5265,'P','Producer',MY),
 (5456,'P','Copyright / Developer','KCE Tokyo'),(5488,'P','Copyright / Publisher','Konami')]
 FC={}

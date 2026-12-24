@@ -6,6 +6,14 @@ Version numbers follow semantic versioning (MAJOR.MINOR.PATCH), as Craig asked o
 - MAJOR: 1.0.0 is the first finished release. After that, a new major number is for a change that breaks something for players, such as old saves.
 - The number is the same on the patch folder, patch files, zip, read-me and this log. A published version is never changed; a fix gets a new number. Build folders keep their own names, listed under each version. v0.5 counts as 0.5.0.
 
+## v0.6.1 (24 December 2026)
+- Nine staff and company names in the ending credits corrected. Names and sources: `Work/menus/STAFF.md`. Readings that are still guesses are listed there too.
+- Only the four credits movies changed (END, ENDKR, ENDMI, ENDMY, on both discs). The small patch keeps the Japanese credits, so it makes exactly the same discs as the v0.6.0 small patch.
+- Memory card saves from the original Japanese version tested, and nothing needed fixing. Saves from 8/16 and 8/25, made with a name typed in Japanese, load with the name intact and play on to Hikari's and Kaori's endings and back to the title. Saving next to or over them works. The system file of a finished Japanese game opens Extras and the Album. The save list shows the date of such a save in Japanese until that slot is saved over. The first save was tested on the v0.6.0 build, whose program is the same.
+- Still in Japanese and left alone: the faint logo on empty Album pictures.
+- Checked: all 15,489 lines read back correctly on both discs; all four patches rebuild their disc exactly; started from power-on; credits seen with the new names.
+- Build: `Work/menus/DSV v0.6.1`, made from `Work/DSV test5`. Checksums are in the README.txt beside each patch.
+
 ## v0.6.0 (23 December 2026)
 - Background signs and the game logo (title screen and opening movies) are now in English. Wording: `Work/menus/SIGNS.md`.
 - No story text changed since v0.5.1. A search of the program files found only song lyrics (kept in Japanese on purpose), an unused developer menu and one unused line still in Japanese.

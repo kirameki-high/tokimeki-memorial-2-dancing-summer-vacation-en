@@ -51,7 +51,7 @@ Everything here is separate from the scene script and `DSV test4`, which is only
 - END scrolls slightly faster, and its lines sit up to 24 px lower than in the others.
 - Checked: ffmpeg decodes the new files; all four play through in the emulator (played in place of the opening by changing the file name at 800701c4 in memory). Not reached by finishing a route.
 - Name sources: cast from Japanese Wikipedia; songwriters from squareenixmusic.com's page for this game's soundtrack.
-- Staff readings are the usual ones, not confirmed. Least certain: 酒見義敬 Sakami, 田中達大 Tatsuhiro, 高橋将喜 Masaki, 松本ドッペ Doppe, 伊藤祐毅 Yuki, 新里英之 Niizato, 山岸隆郎 Takao, 加藤尚志 Hisashi, 渡場雄 Yu Watariba, 新出慎一郎 Shinde, 山本暎哲 Eitetsu, 原子内利彦 Harakonai, 奥山貴生 Takao, 糸川幸良 Yukiyoshi, 北沢章子 Akiko, さゆ鈴 Sayurin, 竹広将史 Masashi Takehiro, 原田昌亮 Masaaki, and the five Korean names.
+- Staff readings: sources, corrections and remaining guesses are in `STAFF.md`.
 
 ## Release v0.5 (23 Dec 2026)
 Patches made from `DSV menus5` with `Work/tools/make_patches.sh "Work/menus/DSV menus5" v0.5`, in `Patches/v0.5` (full) and `Patches/v0.5 small` (credits movies left as in the original). All four rebuild their disc exactly. Checksums are in each README.txt. xdelta3 with a 1 GB window takes over 14 minutes and swaps; 128 MB takes about a minute and gives the same size.
@@ -70,3 +70,10 @@ Patches made from `DSV menus6` (built from `Work/DSV test5`), in `Patches/v0.5.1
 
 ## Release v0.6.0 (23 Dec 2026)
 Patches made from `DSV menus7` (built from `Work/DSV test5`; the same discs as `DSV pics2`), in `Patches/v0.6.0` and `Patches/v0.6.0 small`: v0.5.1 plus the pictures. The small patch keeps the Japanese credits but has the English logo in the openings. Log in `CHANGELOG.md`. First named v0.5.2. How to number the next version is at the top of `CHANGELOG.md`.
+
+## Staff names corrected (24 Dec 2026, after v0.6.0)
+Watashiba, Niide (twice) and Niisato changed in `tools/credtext.py`; the four ending movies in `out/mov` were re-encoded. About 135 frames differ in each. The v0.6.0 versions are in `out_v060_mov`. All four played in the emulator. Not in any release yet.
+Second round the same day, from the MobyGames list: Studio Foma, Denrakusha, Sakemi, Masayoshi Takahashi, Harashinai, Hitomi Saito. Movies re-encoded again and played to the end in the emulator; these are the ones for v0.6.1.
+
+## Release v0.6.1 (24 Dec 2026)
+Patches made from `Work/menus/DSV v0.6.1` (built from `Work/DSV test5`), in `Patches/v0.6.1` and `Patches/v0.6.1 small`. Against v0.6.0 only the four credits movies differ, on both discs; the small patch makes the same discs as v0.6.0 small. Japanese memory card saves tested, see `CHANGELOG.md`. Known leftover: the Japanese logo on empty Album pictures.
