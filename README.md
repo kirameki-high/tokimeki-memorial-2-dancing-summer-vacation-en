@@ -13,6 +13,11 @@ What changed in each version, and how versions are numbered, is in [CHANGELOG.md
 - The small patch leaves the credits in Japanese. They are a video, and redrawing them makes the full patch
   about 80 MB a disc instead of 1 to 3 MB.
 
+| | |
+|---|---|
+| ![Title screen with the English logo](docs/screenshots/title.png) | ![Hikari asks where to go, in English](docs/screenshots/scene.png) |
+| ![Miyuki waits while you choose one of three English replies](docs/screenshots/choice.png) | ![The dance game](docs/screenshots/dance.png) |
+
 The translation and tools were made with Claude (Anthropic), directed by Craig.
 
 ## Disclaimer
@@ -20,8 +25,8 @@ The translation and tools were made with Claude (Anthropic), directed by Craig.
 This is an unofficial fan project, not affiliated with, endorsed by or sponsored by Konami. *Tokimeki Memorial*
 and all related names, characters and artwork belong to Konami Digital Entertainment.
 
-This repository contains no disc images, BIOS files, pictures or Japanese script. You need your own copy of
-the game. Only xdelta patches are ever released, never patched images.
+This repository contains no disc images, BIOS files, extracted artwork or Japanese script. The four screenshots above
+are © Konami and only show what the translation looks like. You need your own copy of the game. Only xdelta patches are ever released, never patched images.
 
 ## Which discs you need
 

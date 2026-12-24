@@ -12,6 +12,7 @@
 *.TPM
 *.TPX
 *.png
+!docs/screenshots/*.png
 *.jpg
 Dancing Summer Vacation (Japan)*/
 English/
