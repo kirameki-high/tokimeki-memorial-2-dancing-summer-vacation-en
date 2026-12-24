@@ -77,3 +77,6 @@ Second round the same day, from the MobyGames list: Studio Foma, Denrakusha, Sak
 
 ## Release v0.6.1 (24 Dec 2026)
 Patches made from `Work/menus/DSV v0.6.1` (built from `Work/DSV test5`), in `Patches/v0.6.1` and `Patches/v0.6.1 small`. Against v0.6.0 only the four credits movies differ, on both discs; the small patch makes the same discs as v0.6.0 small. Japanese memory card saves tested, see `CHANGELOG.md`. Known leftover: the Japanese logo on empty Album pictures.
+
+## Release v0.7.0 (24 Dec 2026)
+English logo on empty Album slots: `tools/nowpri.py` (run in `Work/menus`) writes `out/S_NOWPRI.BMP`, and `build_menus.py` picks it up. It fits the Japanese title logo to the old picture for place and fading, then draws the English letters there. Patches from `Work/menus/DSV v0.7.0` in `Patches/v0.7.0` and `Patches/v0.7.0 small`. The full build ran with an almost final picture; the final one was then written over it in both discs (a rebuild gives the same result). Screenshot: `album-v0.7.0.png`.
