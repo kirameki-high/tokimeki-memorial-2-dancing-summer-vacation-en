@@ -6,6 +6,13 @@ Version numbers follow semantic versioning (MAJOR.MINOR.PATCH), as Craig asked o
 - MAJOR: 1.0.0 is the first finished release. After that, a new major number is for a change that breaks something for players, such as old saves.
 - The number is the same on the patch folder, patch files, zip, read-me and this log. A published version is never changed; a fix gets a new number. Build folders keep their own names, listed under each version. v0.5 counts as 0.5.0.
 
+## v0.7.2 (29 December 2026, not published)
+- Proofreading: 24 lines in 14 scenes corrected, where the English was mistranslated or unclear.
+- New: the title screen shows the version number, under the logo. It comes from the `VERSION` file, and every build stamps it (`Work/menus/tools/stamp.py`).
+- Checked: all 15,489 lines read back correctly on both discs; only the 14 scenes and the title picture differ from v0.7.1; the title screen and every corrected line seen in the emulator.
+- Not tested: a new full playthrough. No patches made yet.
+- Build: `Work/menus/DSV v0.7.2`.
+
 ## v0.7.1 (24 December 2026)
 - Fixed: with a plain controller (no vibration) the Options box was too narrow. "Load Game" and "Load EVS" were cut off and the volume bars stuck out. The original pads its volume lines with spaces to keep the box wide; the English ones now do the same. This bug was in every earlier version.
 - Fixed: a stray arrow beside the button picture in the Volume and On/Off hints.

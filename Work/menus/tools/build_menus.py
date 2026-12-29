@@ -1,13 +1,14 @@
 """build_menus.py SRC_DIR OUT_DIR: copy a finished test build and add the English menus on top. SRC_DIR is only read."""
 import sys,os,glob,subprocess,struct
 H=os.path.dirname(os.path.abspath(__file__));R=os.path.join(H,'../../..');sys.path[:0]=[H,R+'/handoff/tools',R+'/Work/tools']
-import exetext,ddrtext,nameentry
+import exetext,ddrtext,nameentry,stamp
 from build import put,Disc,fix
 src,dst=sys.argv[1:3];os.makedirs(dst,exist_ok=True);assert os.path.abspath(src)!=os.path.abspath(dst)
 for f in glob.glob(src+'/DSV[12]*'): subprocess.check_call(['cp','-c','-f',f,dst])
 subprocess.check_call(['chmod','-R','u+w',dst])
 name=os.path.basename(dst);open(dst+'/'+name+'.m3u','w').write('DSV1.cue\nDSV2.cue\n')
 new={n:open(R+'/Work/menus/out/'+n,'rb').read() for n in os.listdir(R+'/Work/menus/out') if n.endswith(('.BMP','.TML'))}
+new['S_START00.TML']=stamp.stamp(new['S_START00.TML']);print('title screen shows',stamp.version())
 for k in '12':
     p='%s/DSV%s-T1.bin'%(dst,k);d=Disc(p);fs={q:(l,s) for q,l,s,_ in d.walk()};log=[]
     exe=next(q for q in fs if q.startswith('SLPM'));l,s=fs[exe];e,ok=exetext.patch(d.read(l,s));assert ok;e=nameentry.patch(e)

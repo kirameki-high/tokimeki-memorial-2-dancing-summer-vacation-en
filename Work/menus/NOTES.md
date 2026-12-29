@@ -83,3 +83,6 @@ English logo on empty Album slots: `tools/nowpri.py` (run in `Work/menus`) write
 
 ## Release v0.7.1 (24 Dec 2026)
 Options menu fixes in `exe_en.tsv` (hints start with three wide spaces, where the button picture goes) and `tools/exetext.py` (volume lines padded to the original length: the box is as wide as its longest line, and the vibration line is only there with a DualShock). Patches from `Work/menus/DSV v0.7.1`.
+
+## Version on the title screen (from v0.7.2, 29 Dec 2026)
+`tools/stamp.py` draws `v` plus the text of the `VERSION` file (main folder) under the right end of "Dancing Summer Vacation". `build_menus.py` calls it on every build, so raise `VERSION` before building. It uses the empty lower part of the subtitle sprites in S_START00.TML; `out/S_START00.TML` itself has no number.
