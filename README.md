@@ -4,7 +4,7 @@ Tools, English script and notes for an unofficial English translation of *Tokime
 Dancing Summer Vacation* (ときめきメモリアル2 Substories Dancing Summer Vacation, Konami / KCE Tokyo, 2000,
 PlayStation, two discs).
 
-**Version 0.7.1 (24 December 2026).** The whole game is translated. Get the patches from the
+**Version 0.7.2 (29 December 2026).** The whole game is translated. Get the patches from the
 [Releases](https://github.com/kirameki-high/tokimeki-memorial-2-dancing-summer-vacation-en/releases) page.
 What changed in each version, and how versions are numbered, is in [CHANGELOG.md](CHANGELOG.md).
 
@@ -35,6 +35,8 @@ The Japanese PlayStation version, both discs, as BIN/CUE images. Only Track 1 of
 | Track 1 (MD5) | Disc 1 (SLPM-86549) | Disc 2 (SLPM-86550) |
 |---|---|---|
 | Original | `0205ef86f46ab9c7b35071c5b9f254e2` | `a17bd1fd9075077682f84cef181a6f41` |
+| v0.7.2 | `7add612b98c0c87226b4ac3973ab3d55` | `8afe17183bd1078b54944f49d5a4d4de` |
+| v0.7.2 small | `cf61034beda08c2eef7dfd80537e309f` | `0e34ddb603dcd25c331a6ddcbbfbc1ee` |
 | v0.7.1 | `69af262d349dc48dc3872e5ae569d7bf` | `28f28658db9d246affee338833a3fc70` |
 | v0.7.1 small | `5de2e646c1b8f76180294d6c02fdf622` | `5048ae99c09861e5b8db8528951f5aff` |
 | v0.7.0 | `2f2b2cf89a7be3edef784deea4c13ae4` | `960cdd1300713f77e22e3ce73a657aed` |
@@ -50,7 +52,7 @@ The patches go on the original Japanese discs, not on discs that already have an
 2. Patch the `(Track 1).bin` file of each disc with the `.xdelta` file for the same disc:
 
    ```sh
-   xdelta3 -d -s "ORIGINAL Track 1.bin" "DSV-English-v0.7.1-disc1.xdelta" "NEW Track 1.bin"
+   xdelta3 -d -s "ORIGINAL Track 1.bin" "DSV-English-v0.7.2-disc1.xdelta" "NEW Track 1.bin"
    ```
 
 3. Put the new file in the copy under exactly the old name. The `.cue` and the other tracks stay as they are.
